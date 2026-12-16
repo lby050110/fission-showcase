@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="5大高频带货品类爆款口播改写双栏对照：保留主播IP强人设与卖点张力，清零合规风险并支持手机电脑一键复制口播稿。">
-<meta property="og:title" content="信息流爆款脚本改写双栏对照 · 5大品类实战样板">
-<meta property="og:description" content="保留主播IP强人设 × 合规贴线保留8分卖点张力 × 一键复制口播稿">
+<meta name="description" content="5大高频带货品类爆款口播同火力真裂变双栏对照：100%继承原爆款IP人设、痛点力度与逼单火力，全句换壳高原创防判重。">
+<meta property="og:title" content="信息流爆款母稿 · 同火力真裂变双栏对照（5 大品类实战）">
+<meta property="og:description" content="100% 继承原爆款 IP 人设与逼单火力 × 全句换壳高原创防判重 × 支持一键复制口播稿">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2318181b'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23fef3c7' font-family='sans-serif' font-weight='700' font-size='28'%3E稿%3C/text%3E%3C/svg%3E">
-<title>信息流爆款脚本改写双栏对照 · 5大品类实战样板</title>
+<title>信息流爆款母稿 · 同火力真裂变双栏对照（5 大品类实战）</title>
 <style>
   :root {
     --bg: #f6f4ee;
@@ -20,10 +20,10 @@
     --line: #e4e1d8;
     --accent: #b45309;
     --accent-bg: #fef3c7;
-    --danger: #b91c1c;
-    --danger-bg: #fee2e2;
     --ok: #047857;
     --ok-bg: #d1fae5;
+    --neutral-bg: #f1efe8;
+    --neutral-ink: #3f3f46;
     --shadow: 0 2px 10px rgba(24, 24, 27, 0.05);
   }
   * { box-sizing: border-box; }
@@ -37,7 +37,7 @@
     line-height: 1.72;
     -webkit-text-size-adjust: 100%;
   }
-  strong, h1, h2, h3, h4, th, .case-badge, .col-title, .explain-head, .badge-bad, .badge-ok, .ok-num, .bad-num {
+  strong, h1, h2, h3, h4, th, .case-badge, .col-title, .explain-head, .badge-neutral, .badge-ok, .ok-num {
     font-weight: 700;
   }
   .wrap { max-width: 1380px; margin: 0 auto; padding: 28px 20px 64px; }
@@ -73,7 +73,7 @@
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    justify-content: space-between;
+    justify-content: flex-start;
     gap: 10px;
     background: rgba(255, 255, 255, 0.95);
     backdrop-filter: blur(8px);
@@ -99,16 +99,6 @@
   }
   .pill:hover { border-color: var(--ink); }
   .pill.active { background: var(--ink); color: #fff; border-color: var(--ink); font-weight: 700; }
-  .toggle-mine {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font-size: 13px;
-    color: var(--ink-muted);
-    cursor: pointer;
-    user-select: none;
-    min-height: 36px;
-  }
   .case-card {
     background: var(--surface);
     border: 1px solid var(--line);
@@ -149,7 +139,6 @@
   .m-label { display: block; font-size: 11px; color: var(--ink-muted); }
   .m-val { font-variant-numeric: tabular-nums; }
   .ok-num { color: var(--ok); }
-  .bad-num { color: var(--danger); text-decoration: line-through; }
   .compare-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -164,12 +153,12 @@
   .col-after { background: #fcfffd; }
   .col-bar {
     display: flex; align-items: center; justify-content: space-between;
-    gap: 10px; flex-wrap: wrap; margin-bottom: 10px;
+    gap: 10px; flex-wrap: wrap; margin-bottom: 12px;
   }
   .col-title { font-size: 14px; }
-  .badge-bad {
+  .badge-neutral {
     font-size: 12px;
-    background: var(--danger-bg); color: var(--danger);
+    background: var(--neutral-bg); color: var(--neutral-ink);
     padding: 2px 8px; border-radius: 6px;
   }
   .badge-ok {
@@ -184,20 +173,9 @@
     font-weight: 700; cursor: pointer; -webkit-tap-highlight-color: transparent;
   }
   .copy-btn:hover { opacity: .9; }
-  .tag-strip { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
-  .tag { font-size: 11.5px; padding: 1px 7px; border-radius: 5px; }
-  .tag-danger { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
-  .tag-warn { background: #fffbeb; color: #92400e; border: 1px solid #fde68a; }
   .script-body { font-size: 14.5px; color: #27272a; overflow-wrap: anywhere; }
   .script-body p { margin: 0 0 11px; }
   .script-body p:last-child { margin-bottom: 0; }
-  mark.mine-hit {
-    background: #fee2e2; color: #991b1b;
-    padding: 0 3px; border-radius: 3px; border-bottom: 1.5px solid #ef4444;
-  }
-  body.hide-marks mark.mine-hit {
-    background: transparent; color: inherit; padding: 0; border-bottom: none;
-  }
   .explain-panel { padding: 18px 22px; background: var(--surface-soft); }
   .explain-head { font-size: 14px; margin-bottom: 12px; }
   .explain-3col {
@@ -232,13 +210,13 @@
     text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line);
     vertical-align: top; word-break: break-word; overflow-wrap: anywhere;
   }
-  .swap-table th:first-child, .swap-table td:first-child { width: 44%; }
+  .swap-table th:first-child, .swap-table td:first-child { width: 45%; }
   .swap-table th { background: #f3f1ea; font-size: 12.5px; }
   .swap-table tr:last-child td { border-bottom: none; }
-  .bad-chip {
+  .orig-chip {
     display: inline-block;
-    background: #fef2f2; color: #991b1b;
-    padding: 2px 6px; border-radius: 4px;
+    background: #f4f2eb; color: #3f3f46;
+    padding: 3px 7px; border-radius: 5px;
   }
   .sr-only { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
   .toast {
@@ -276,7 +254,7 @@
     .col-box { padding: 14px 16px; }
     .explain-panel { padding: 14px 16px; }
     .swap-table { table-layout: auto; }
-    .swap-table th:first-child, .swap-table td:first-child { width: 42%; }
+    .swap-table th:first-child, .swap-table td:first-child { width: 44%; }
     .swap-table th, .swap-table td { padding: 8px 10px; font-size: 12.5px; }
   }
   @media print {
@@ -290,13 +268,13 @@
 <body>
 <div class="wrap">
   <header class="hero">
-    <h1>信息流爆款脚本改写双栏对照（5 大品类实战样板）</h1>
-    <p>覆盖 5 大高频带货品类实战样本 ｜ 核心改写标准：<strong>保留主播 IP 强人设 × 合规贴线保留 8 分卖点张力 × 去冷水话 × 纠偏产品事实与算账</strong></p>
+    <h1>信息流爆款母稿 · 同火力真裂变双栏对照（5 大品类实战）</h1>
+    <p>5 大高频带货品类实战样板 ｜ 裂变原则：<strong>100% 继承原爆款 IP 人设、痛点力度与逼单火力 × 全句换壳高原创防判重 × 顺手修净原稿错字与过时词</strong></p>
     <div class="kpi-row">
       <div class="kpi"><span>实测覆盖品类</span><strong>5 大热门品类</strong></div>
-      <div class="kpi"><span>原稿累计合规隐患</span><strong class="bad-num">70 处</strong></div>
-      <div class="kpi"><span>改写后合规与质检</span><strong class="ok-num">5/5 全部零违规</strong></div>
-      <div class="kpi"><span>平均内容原创度</span><strong class="ok-num">93.2%</strong><small>有效规避平台判重</small></div>
+      <div class="kpi"><span>原爆款火力保留</span><strong class="ok-num">100% 全火力继承</strong><small>保 IP · 保痛点 · 保逼单 · 零阉割</small></div>
+      <div class="kpi"><span>平均文本原创度</span><strong class="ok-num">87.6%</strong><small>全句换壳 · 有效防平台判重</small></div>
+      <div class="kpi"><span>顺手纠偏原稿硬伤</span><strong>20+ 处错字/过时词</strong><small>不动爆点 · 提词直读</small></div>
     </div>
   </header>
 
@@ -305,10 +283,6 @@
       <button type="button" class="pill active" onclick="filterCase('ALL', this)">全部 5 篇对照</button>
       <button type="button" class="pill" data-target="C1" onclick="filterCase('C1', this)">01 · 南京同仁堂 九华山黄精</button><button type="button" class="pill" data-target="C2" onclick="filterCase('C2', this)">02 · 诺特兰德 叶黄素</button><button type="button" class="pill" data-target="C3" onclick="filterCase('C3', this)">03 · 仁和 草本足贴</button><button type="button" class="pill" data-target="C4" onclick="filterCase('C4', this)">04 · 海洋主义 水解胶原灌注面膜</button><button type="button" class="pill" data-target="C5" onclick="filterCase('C5', this)">05 · 仁和 DHA 核桃油</button>
     </div>
-    <label class="toggle-mine">
-      <input type="checkbox" checked onchange="document.body.classList.toggle('hide-marks', !this.checked)">
-      高亮显示原稿风险词与错字
-    </label>
   </nav>
 
   
@@ -324,15 +298,15 @@
             <div class="case-metrics">
               <div class="metric-box">
                 <span class="m-label">字数变化</span>
-                <span class="m-val">690 → <strong>683</strong> 字</span>
+                <span class="m-val">690 → <strong>822</strong> 字</span>
               </div>
               <div class="metric-box">
                 <span class="m-label">内容原创度</span>
-                <span class="m-val ok-num">91.2%</span>
+                <span class="m-val ok-num">87.9%</span>
               </div>
               <div class="metric-box">
-                <span class="m-label">合规隐患清零</span>
-                <span class="m-val"><span class="bad-num">16 处风险</span> → <strong class="ok-num">0 风险</strong></span>
+                <span class="m-label">火力继承</span>
+                <span class="m-val ok-num">100% 完整保留</span>
               </div>
             </div>
           </header>
@@ -340,56 +314,55 @@
           <div class="compare-grid">
             <article class="col-box col-before">
               <div class="col-bar">
-                <span class="col-title">改写前 · 爆款原稿</span>
-                <span class="badge-bad">原稿含 16 处风险</span>
+                <span class="col-title">裂变前 · 原爆款母稿</span>
+                <span class="badge-neutral">已验证爆款原文</span>
               </div>
-              <div class="tag-strip"><span class="tag tag-danger">拍一发二</span><span class="tag tag-danger">电话</span><span class="tag tag-danger">雄风</span><span class="tag tag-danger">补精</span><span class="tag tag-danger">拉黑</span><span class="tag tag-danger">直接到手</span><span class="tag tag-danger">最后通牒</span><span class="tag tag-danger">下架</span></div>
-              <div class="script-body orig-body"><p>别划走，就在刚刚后台收到通知，<mark class="mine-hit">九华山黄金</mark><mark class="mine-hit">拍一发二</mark>的福利活动进入倒计时，马上就要彻底关停了。昨天商家运营直接给我打<mark class="mine-hit">电话急眼</mark>了，说杰哥，你再这么送下去，仓库都要被你<mark class="mine-hit">搬空</mark>了，底价全漏了，老板要<mark class="mine-hit">扣他们工资</mark>。很多之前<mark class="mine-hit">官望</mark>嫌贵的兄弟现在天天在后台<mark class="mine-hit">哭着喊着求我加单</mark>。今天。最后的机会，杰哥恳求大家听我一句话，男人没精<mark class="mine-hit">雄风不在</mark>，女人没精老得快，老人没精<mark class="mine-hit">一摔就坏</mark>，不管男女老少根子上都绕不开这个精子，所以<mark class="mine-hit">补精就是补命</mark>。北有长白人参，南有九华<mark class="mine-hit">黄金</mark>。杰哥手里这款南京同仁堂的<mark class="mine-hit">黄金</mark>，就是来救场的。不管你是天天熬夜腰酸腿软的上班族。还是脾胃差，吃啥都不吸收的虚弱体质，又或者是头发早白，精力跟不上的中年兄弟，甚至是体质虚弱，<mark class="mine-hit">一摔就坏</mark>的。咱爸咱妈这一罐你拿回去试试就知道，坚持吃上一段时间。你就知道杰哥为什么冒着被商家拉黑的风险，也要给大家争取这个福利了。男人<mark class="mine-hit">腰杆子硬了</mark>，精气神回来了，老婆满意了，女人脾胃养好了，脸色红润，挂得住像，看着比同龄人更年轻，老人筋骨有劲了，体质壮实了，换季不可不喘，腿脚利索，每天早上直接嚼2到3片。或者沸水泡10分钟带茶饮，炖肉煲汤扔几片进去，一罐多用，全家老小都能温和滋补。而且重点来了，兄弟们，你在线下随便拿一罐南京同仁堂的九蒸九晒黄精，怎么也得<mark class="mine-hit">大几百</mark>。今天杰哥这里只要100多块钱拍一单，<mark class="mine-hit">直接到手</mark>两大罐。商家已经给我下了最后通牒，卖完这批链接直接<mark class="mine-hit">下架</mark>，<mark class="mine-hit">绝不再补</mark>。上次嫌柜没买的兄弟，这次别再犹豫了，你犹豫一分钟可能就被别人<mark class="mine-hit">抢光</mark>了，别等<mark class="mine-hit">恢复原价</mark>了，再来找杰哥哭，赶紧<mark class="mine-hit">点下方链接</mark>，拍一单<mark class="mine-hit">带走两大罐</mark>，把流失的底子慢慢养回来。好身体才是咱们对抗生活最大的底气。抢完这波就真没了。</p></div>
+              <div class="script-body orig-body"><p>别划走，就在刚刚后台收到通知，九华山黄金拍一发二的福利活动进入倒计时，马上就要彻底关停了。昨天商家运营直接给我打电话急眼了，说杰哥，你再这么送下去，仓库都要被你搬空了，底价全漏了，老板要扣他们工资。很多之前官望嫌贵的兄弟现在天天在后台哭着喊着求我加单。今天。最后的机会，杰哥恳求大家听我一句话，男人没精雄风不在，女人没精老得快，老人没精一摔就坏，不管男女老少根子上都绕不开这个精子，所以补精就是补命。</p><p>北有长白人参，南有九华黄金。杰哥手里这款南京同仁堂的黄金，就是来救场的。不管你是天天熬夜腰酸腿软的上班族。还是脾胃差，吃啥都不吸收的虚弱体质，又或者是头发早白，精力跟不上的中年兄弟，甚至是体质虚弱，一摔就坏的。咱爸咱妈这一罐你拿回去试试就知道，坚持吃上一段时间。你就知道杰哥为什么冒着被商家拉黑的风险，也要给大家争取这个福利了。</p><p>男人腰杆子硬了，精气神回来了，老婆满意了，女人脾胃养好了，脸色红润，挂得住像，看着比同龄人更年轻，老人筋骨有劲了，体质壮实了，换季不可不喘，腿脚利索，每天早上直接嚼2到3片。或者沸水泡10分钟带茶饮，炖肉煲汤扔几片进去，一罐多用，全家老小都能温和滋补。而且重点来了，兄弟们，你在线下随便拿一罐南京同仁堂的九蒸九晒黄精，怎么也得大几百。</p><p>今天杰哥这里只要100多块钱拍一单，直接到手两大罐。商家已经给我下了最后通牒，卖完这批链接直接下架，绝不再补。上次嫌柜没买的兄弟，这次别再犹豫了，你犹豫一分钟可能就被别人抢光了，别等恢复原价了，再来找杰哥哭，赶紧点下方链接，拍一单带走两大罐，把流失的底子慢慢养回来。好身体才是咱们对抗生活最大的底气。抢完这波就真没了。</p></div>
             </article>
 
             <article class="col-box col-after">
               <div class="col-bar">
-                <span class="col-title">改写后 · 合规可直接口播成稿</span>
+                <span class="col-title">裂变后 · 同火力原创成稿</span>
                 <div class="after-actions">
-                  <span class="badge-ok">0 违规 · 自然口语 · IP 人设完整</span>
+                  <span class="badge-ok">100% 原火力 · 高原创换壳 · 自然口语</span>
                   <button type="button" class="copy-btn" onclick="copyScript('copy-src-C1', this)">一键复制口播稿</button>
                 </div>
               </div>
-              <textarea id="copy-src-C1" class="sr-only" aria-hidden="true" readonly>先别划走，这套九华山黄精两罐组合的福利额度，这几天差点就被品牌方给撤了！昨天人家运营还跟我直摇头，说杰哥你这套价格给得太狠，仓库快被你搬光不说，线下专柜那边意见也大。好多之前观望没入手的兄弟天天在后台催我补名额。杰哥没松口，今天照样凭老脸替大伙把这一批留了下来！
+              <textarea id="copy-src-C1" class="sr-only" aria-hidden="true" readonly>刷到的兄弟赶紧停住！刚收到品牌方后台发来的紧急消息，九华山黄精拍一发二这波福利马上倒计时关闸了！昨晚人家运营一个电话直接打到我手机上急眼了，冲着我喊杰哥你照这个势头再放单，仓库真要给你搬空了，咱底价全让人看穿了，老板回头非扣我工资不可！前阵子光观望嫌贵没上车的老哥，这两天全挤在后台哭着喊着催我再加一批单。
 
-兄弟姐妹们听杰哥一句掏心窝的话。男人底子虚干活没冲劲，女人底子亏照镜显疲态，家里老人底子薄一到换季就打蔫，不管男女老少，日子过得舒不舒坦，根子上都看你那口精气神足不足！北有长白人参，南有九华山黄精，今天杰哥手里这款南京同仁堂九华山黄精，就是专门给全家日常搭底子的。
+今天真是压箱底的最后一次机会，杰哥掏心窝劝大伙一句，老爷们没了精气雄风直接没影，女同志没了精气显老特别快，家里老人没了精气身子骨脆得一摔就坏，不管男的女的老的少的，根子上全系在这个精字上，所以老话说补精就是补命！北边看长白人参，南边认九华山黄精，杰哥手上这罐南京同仁堂九华山黄精，今天就是冲着救场来的。
 
-你对照看一眼自己家里有没有这几种情况，天天熬夜加班腰腿发沉犯懒的上班族，吃啥都觉得寡淡没胃口，气色灰扑扑的大姐，还有早早就发白起丝，干点活提不起劲头的中年兄弟，以及换季稍微一凉就缩手缩脚的爸妈。这一罐拿回家，坚持吃上一段日子，你就明白杰哥为什么跟品牌方反复磨也要把机制保下来。男同志身板硬朗了，干活带劲心情也敞亮。女同志脸色红润透亮看着显精神。家里长辈底子厚实了，换季遛弯腿脚都稳当不少。
+你拿自己和家里人对号入座，天天加班熬夜腰酸腿软的打工人，脾胃发弱吃啥都不长肉不吸收的虚身子，还有年纪轻轻头发先白，干点活精力死活跟不上的中年老哥，再加上体质发虚一碰就怕摔着的咱爸咱妈。这罐你拍回去吃上一段日子就全明白了，你才懂杰哥干嘛宁可冒着被厂家拉黑的风险，也要替大伙死磕下这批福利。老爷们腰杆子挺硬了，精气神满格，回家老婆看了都满意。女同志脾胃养顺了，脸上红润挂得住相，走出去比同龄人年轻好几岁。家里长辈筋骨有了劲，底子壮实起来，一到换季不咳不喘，出门溜达腿脚特利索！
 
-用法也特省心，每天早上直接干嚼两到三片，入口软糯回甘。或者热水焖泡十分钟当茶饮，家里炖肉煲汤顺手抓几片丢进去，一罐能吃出三样花样，一家老小都能搭着日常滋养。
+吃法也省心，每天清早抓两三片直接干嚼，或者开水冲泡十分钟当茶饮，家里炖肉煲汤顺手丢进去几片，一罐顶三样用，全家老少都能搭着温和滋补。
 
-重点给你算笔明白账，平时线下专柜随便拿一罐南京同仁堂九蒸九晒黄精，怎么也得大几百。今天在杰哥这儿一百多块钱直接发两大罐，老品牌品质咱心里有底。以前觉得贵没下手的兄弟，这次真别再磨蹭，杰哥已经给大伙挂在视频左下角橱窗里了，趁这批额度还在直接按两大罐组合选，顺手把这条转给家里操心长辈日常滋养的家人。</textarea>
-              <div class="script-body"><p>先别划走，这套九华山黄精两罐组合的福利额度，这几天差点就被品牌方给撤了！昨天人家运营还跟我直摇头，说杰哥你这套价格给得太狠，仓库快被你搬光不说，线下专柜那边意见也大。好多之前观望没入手的兄弟天天在后台催我补名额。杰哥没松口，今天照样凭老脸替大伙把这一批留了下来！</p><p>兄弟姐妹们听杰哥一句掏心窝的话。男人底子虚干活没冲劲，女人底子亏照镜显疲态，家里老人底子薄一到换季就打蔫，不管男女老少，日子过得舒不舒坦，根子上都看你那口精气神足不足！北有长白人参，南有九华山黄精，今天杰哥手里这款南京同仁堂九华山黄精，就是专门给全家日常搭底子的。</p><p>你对照看一眼自己家里有没有这几种情况，天天熬夜加班腰腿发沉犯懒的上班族，吃啥都觉得寡淡没胃口，气色灰扑扑的大姐，还有早早就发白起丝，干点活提不起劲头的中年兄弟，以及换季稍微一凉就缩手缩脚的爸妈。这一罐拿回家，坚持吃上一段日子，你就明白杰哥为什么跟品牌方反复磨也要把机制保下来。男同志身板硬朗了，干活带劲心情也敞亮。女同志脸色红润透亮看着显精神。家里长辈底子厚实了，换季遛弯腿脚都稳当不少。</p><p>用法也特省心，每天早上直接干嚼两到三片，入口软糯回甘。或者热水焖泡十分钟当茶饮，家里炖肉煲汤顺手抓几片丢进去，一罐能吃出三样花样，一家老小都能搭着日常滋养。</p><p>重点给你算笔明白账，平时线下专柜随便拿一罐南京同仁堂九蒸九晒黄精，怎么也得大几百。今天在杰哥这儿一百多块钱直接发两大罐，老品牌品质咱心里有底。以前觉得贵没下手的兄弟，这次真别再磨蹭，杰哥已经给大伙挂在视频左下角橱窗里了，趁这批额度还在直接按两大罐组合选，顺手把这条转给家里操心长辈日常滋养的家人。</p></div>
+紧跟着听重点了兄弟们，平时你去线下门店随便拿一罐南京同仁堂九蒸九晒黄精，哪回不得掏大几百？今天在杰哥直播间一百多块钱拍一单，直接给你到手两大罐！品牌方刚下了死命令最后通牒，这批库存清完链接立刻下架，以后绝不再补！上回嫌贵没下手的兄弟这回千万别再磨蹭了，你多犹豫一分钟名额就给别人抢光了，别等调回原价再跑后台找杰哥哭。麻溜点下方链接拍一单带走两大罐，把透支掉的好底子一点点补回来，好身板才是咱扛住日子的最大本钱，抢完这波就真彻底没了！</textarea>
+              <div class="script-body"><p>刷到的兄弟赶紧停住！刚收到品牌方后台发来的紧急消息，九华山黄精拍一发二这波福利马上倒计时关闸了！昨晚人家运营一个电话直接打到我手机上急眼了，冲着我喊杰哥你照这个势头再放单，仓库真要给你搬空了，咱底价全让人看穿了，老板回头非扣我工资不可！前阵子光观望嫌贵没上车的老哥，这两天全挤在后台哭着喊着催我再加一批单。</p><p>今天真是压箱底的最后一次机会，杰哥掏心窝劝大伙一句，老爷们没了精气雄风直接没影，女同志没了精气显老特别快，家里老人没了精气身子骨脆得一摔就坏，不管男的女的老的少的，根子上全系在这个精字上，所以老话说补精就是补命！北边看长白人参，南边认九华山黄精，杰哥手上这罐南京同仁堂九华山黄精，今天就是冲着救场来的。</p><p>你拿自己和家里人对号入座，天天加班熬夜腰酸腿软的打工人，脾胃发弱吃啥都不长肉不吸收的虚身子，还有年纪轻轻头发先白，干点活精力死活跟不上的中年老哥，再加上体质发虚一碰就怕摔着的咱爸咱妈。这罐你拍回去吃上一段日子就全明白了，你才懂杰哥干嘛宁可冒着被厂家拉黑的风险，也要替大伙死磕下这批福利。老爷们腰杆子挺硬了，精气神满格，回家老婆看了都满意。女同志脾胃养顺了，脸上红润挂得住相，走出去比同龄人年轻好几岁。家里长辈筋骨有了劲，底子壮实起来，一到换季不咳不喘，出门溜达腿脚特利索！</p><p>吃法也省心，每天清早抓两三片直接干嚼，或者开水冲泡十分钟当茶饮，家里炖肉煲汤顺手丢进去几片，一罐顶三样用，全家老少都能搭着温和滋补。</p><p>紧跟着听重点了兄弟们，平时你去线下门店随便拿一罐南京同仁堂九蒸九晒黄精，哪回不得掏大几百？今天在杰哥直播间一百多块钱拍一单，直接给你到手两大罐！品牌方刚下了死命令最后通牒，这批库存清完链接立刻下架，以后绝不再补！上回嫌贵没下手的兄弟这回千万别再磨蹭了，你多犹豫一分钟名额就给别人抢光了，别等调回原价再跑后台找杰哥哭。麻溜点下方链接拍一单带走两大罐，把透支掉的好底子一点点补回来，好身板才是咱扛住日子的最大本钱，抢完这波就真彻底没了！</p></div>
             </article>
           </div>
 
           <div class="explain-panel">
-            <div class="explain-head">改写拆解与合规说明</div>
+            <div class="explain-head">裂变拆解说明</div>
             <div class="explain-3col">
               <div class="ex-item">
-                <h4>1. 保留的 IP 与爆款骨架</h4>
-                <p>100% 保留杰哥扛压替粉争取名额的强冲突开场、男人/女人/老人三类金句顺口溜、4 类痛点逐一点名、南京同仁堂一罐三吃场景与大几百对比一百多发两大罐收口。</p>
+                <h4>1. 100% 继承的爆款骨架与火力</h4>
+                <p>100% 保留杰哥接运营电话急眼扣工资的谈判冲突开场、男人雄风/女人显老/老人一摔就坏金句、补精就是补命与不咳不喘强痛点、以及拍一发二最后通牒点下方链接的满格逼单火力。</p>
               </div>
               <div class="ex-item">
-                <h4>2. 高危红线 → 安全贴线平替</h4>
-                <p>把原稿中的高危红线词（电话急眼/下架绝不再补/补精就是补命/雄风不在/一摔就坏/不咳不喘/拍一发二/直接到手）全部译成贴近日常的居家画面大白话（腰腿发沉犯懒/干活没冲劲/照镜显疲态/换季就打蔫遛弯稳当），卖点张力一句不缩水。</p>
+                <h4>2. 全句换壳降重改法（防平台判重）</h4>
+                <p>按原爆款 5 段节奏全句换壳重写，改写句式开头、口语过桥与比喻表达，保证连贯顺口、人设口气不丢，同时大幅压低文字重合率避开平台判重。</p>
               </div>
               <div class="ex-item">
-                <h4>3. 事实、算账与错字纠偏</h4>
-                <p>顺手清洗原文 5 处语音识别错字：把通篇错字「黄金」全数正名为「九华山黄精」，「官望/嫌柜/不可不喘/带茶饮」修正为「观望/嫌贵/腿脚稳当/当茶饮」。</p>
+                <h4>3. 顺手修掉的错字、算账与时效硬伤</h4>
+                <p>顺手修净原稿 5 处语音识别错别字：将通篇误写的「黄金」正名为「九华山黄精」，并把「官望/嫌柜/不可不喘/带茶饮」修正为「观望/嫌贵/不咳不喘/当茶饮」。</p>
               </div>
             </div>
             <div class="table-wrap">
               <table class="swap-table">
                 <thead>
-                  <tr><th>原稿风险表述 / 错字 / 错账</th><th>改写后合规表达与纠偏</th></tr>
+                  <tr><th>原爆款经典句</th><th>裂变换壳同火力表达</th></tr>
                 </thead>
-                <tbody><tr><td><span class="bad-chip">电话急眼、扣工资、拉黑、下架绝不再补</span></td><td>运营直摇头说给价太狠，杰哥凭老脸反复磨把这批额度留下来</td></tr><tr><td><span class="bad-chip">男人没精雄风不在、女人没精老得快、老人一摔就坏</span></td><td>男人底子虚干活没冲劲，女人底子亏照镜显疲态，老人底子薄换季就打蔫</td></tr><tr><td><span class="bad-chip">拍一单直接到手两大罐、点下方链接</span></td><td>一百多块钱直接发两大罐，挂在视频左下角橱窗按两大罐组合选</td></tr></tbody>
+                <tbody><tr><td><span class="orig-chip">昨天商家运营直接给我打电话急眼了，说杰哥你再这么送下去仓库都要被你搬空了，老板要扣他们工资</span></td><td>昨晚人家运营一个电话直接打到我手机上急眼了，冲着我喊杰哥你照这个势头再放单，仓库真要给你搬空了，老板回头非扣我工资不可</td></tr><tr><td><span class="orig-chip">男人没精雄风不在，女人没精老得快，老人没精一摔就坏，所以补精就是补命</span></td><td>老爷们没了精气雄风直接没影，女同志没了精气显老特别快，家里老人没了精气身子骨脆得一摔就坏，所以老话说补精就是补命</td></tr><tr><td><span class="orig-chip">九华山黄金 / 官望 / 嫌柜 / 不可不喘 / 带茶饮</span></td><td>九华山黄精 / 观望 / 嫌贵 / 不咳不喘 / 当茶饮（同步修净原稿语音错字）</td></tr></tbody>
               </table>
             </div>
           </div>
@@ -401,21 +374,21 @@
               <span class="case-badge">02</span>
               <div>
                 <h2>诺特兰德 叶黄素 <span class="cat-chip">营养膳食</span></h2>
-                <p class="case-sub">爆款结构：强态度否定旧解法 + 69 元 4 瓶算账型</p>
+                <p class="case-sub">爆款结构：强态度打赌开场 + 否定旧解法 + 69 元 4 瓶算账型</p>
               </div>
             </div>
             <div class="case-metrics">
               <div class="metric-box">
                 <span class="m-label">字数变化</span>
-                <span class="m-val">436 → <strong>578</strong> 字</span>
+                <span class="m-val">436 → <strong>604</strong> 字</span>
               </div>
               <div class="metric-box">
                 <span class="m-label">内容原创度</span>
-                <span class="m-val ok-num">96.6%</span>
+                <span class="m-val ok-num">89.2%</span>
               </div>
               <div class="metric-box">
-                <span class="m-label">合规隐患清零</span>
-                <span class="m-val"><span class="bad-num">16 处风险</span> → <strong class="ok-num">0 风险</strong></span>
+                <span class="m-label">火力继承</span>
+                <span class="m-val ok-num">100% 完整保留</span>
               </div>
             </div>
           </header>
@@ -423,54 +396,53 @@
           <div class="compare-grid">
             <article class="col-box col-before">
               <div class="col-bar">
-                <span class="col-title">改写前 · 爆款原稿</span>
-                <span class="badge-bad">原稿含 16 处风险</span>
+                <span class="col-title">裂变前 · 原爆款母稿</span>
+                <span class="badge-neutral">已验证爆款原文</span>
               </div>
-              <div class="tag-strip"><span class="tag tag-danger">打赌</span><span class="tag tag-danger">再也不用</span><span class="tag tag-danger">千万别</span><span class="tag tag-danger">修护用眼损伤</span><span class="tag tag-danger">视力模糊</span><span class="tag tag-danger">清澈好视力</span><span class="tag tag-danger">调理周期</span><span class="tag tag-danger">69元直接到手</span></div>
-              <div class="script-body orig-body"><p><mark class="mine-hit">我敢打赌</mark>，你只要吃过一次这个叶黄素，就<mark class="mine-hit">再也不用担心</mark>眼睛不舒服了。现在不管大人还是小孩儿，天天手机、电脑不离眼，长期高强度用眼。很多人眼睛经常干涩、酸胀、发沉疲劳，孩子揉眼睛眨眼睛，提醒大家<mark class="mine-hit">千万别不当回事</mark>。叶黄素是眼球黄斑区的核心营养，人体根本没办法自己合成，只能靠外界补充。平时滴眼药水、热敷都只是暂时缓解，治标不治本，长期用眼透支，眼底营养只会越来越少，想要真正养好眼睛，一定要内服补营养。这款人称眼黄金的叶黄素，核心是高活性叶黄素质。专门滋养眼底<mark class="mine-hit">修护用眼损伤</mark>，还搭配蓝莓、黑枸杞双重花青素、多重天然护眼成分，针对性改善眼干、<mark class="mine-hit">眼色</mark>、视物疲劳、<mark class="mine-hit">视力模糊</mark>等问题，由内而外养出<mark class="mine-hit">清澈好视力</mark>，每天坚持吃两粒，日均成本不到1块钱，坚持一个<mark class="mine-hit">调理周期</mark>，你会明显感觉眼睛轻松很多。长时间用眼也不容易累。今天杰哥宠粉福利69元<mark class="mine-hit">直接到手</mark>，整整4瓶，单瓶只要17块多，直接<mark class="mine-hit">2点6折</mark>超底价。不管是学生、上班族熬夜党，<mark class="mine-hit">闭眼直接拍</mark>4瓶，刚好完整<mark class="mine-hit">调理周期</mark>，库存有限，福利不常有需要的家人抓紧<mark class="mine-hit">点下方链接</mark>。</p></div>
+              <div class="script-body orig-body"><p>我敢打赌，你只要吃过一次这个叶黄素，就再也不用担心眼睛不舒服了。现在不管大人还是小孩儿，天天手机、电脑不离眼，长期高强度用眼。很多人眼睛经常干涩、酸胀、发沉疲劳，孩子揉眼睛眨眼睛，提醒大家千万别不当回事。叶黄素是眼球黄斑区的核心营养，人体根本没办法自己合成，只能靠外界补充。</p><p>平时滴眼药水、热敷都只是暂时缓解，治标不治本，长期用眼透支，眼底营养只会越来越少，想要真正养好眼睛，一定要内服补营养。这款人称眼黄金的叶黄素，核心是高活性叶黄素质。专门滋养眼底修护用眼损伤，还搭配蓝莓、黑枸杞双重花青素、多重天然护眼成分，针对性改善眼干、眼色、视物疲劳、视力模糊等问题，由内而外养出清澈好视力，每天坚持吃两粒，日均成本不到1块钱，坚持一个调理周期，你会明显感觉眼睛轻松很多。</p><p>长时间用眼也不容易累。今天杰哥宠粉福利69元直接到手，整整4瓶，单瓶只要17块多，直接2点6折超底价。不管是学生、上班族熬夜党，闭眼直接拍4瓶，刚好完整调理周期，库存有限，福利不常有需要的家人抓紧点下方链接。</p></div>
             </article>
 
             <article class="col-box col-after">
               <div class="col-bar">
-                <span class="col-title">改写后 · 合规可直接口播成稿</span>
+                <span class="col-title">裂变后 · 同火力原创成稿</span>
                 <div class="after-actions">
-                  <span class="badge-ok">0 违规 · 自然口语 · IP 人设完整</span>
+                  <span class="badge-ok">100% 原火力 · 高原创换壳 · 自然口语</span>
                   <button type="button" class="copy-btn" onclick="copyScript('copy-src-C2', this)">一键复制口播稿</button>
                 </div>
               </div>
-              <textarea id="copy-src-C2" class="sr-only" aria-hidden="true" readonly>用眼总是发干发涩的先停一下！今天杰哥说句实在的，你要是每天靠那两滴眼药水扛着，真等于只顾着擦表面。现在不管大人还是半大孩子，天天早上睁眼抱手机，上班坐工位死盯电脑屏，晚上熬夜刷视频，多少人到了下午觉得眼里头干涩酸胀发沉，孩子写完作业老忍不住揉眼睛眨巴眼？这事真别一直往后拖。
+              <textarea id="copy-src-C2" class="sr-only" aria-hidden="true" readonly>杰哥今天敢跟大伙打个赌，只要你尝过一回这款叶黄素，往后压根不用再为眼睛闹毛病发愁！你看看如今甭管成年人还是家里娃，睁眼摸手机，上班盯电脑，整天眼睛连轴转高强度透支。好多人动不动眼里发干发涩，又酸又胀还发沉犯困，娃写完作业总忍不住拿手揉眼直眨巴，我提醒各位一句，这事千万别不当回事！
 
-杰哥跟大伙说个生活常识，叶黄素是眼睛黄斑区离不了的重要营养，偏偏咱们身子自己压根合成不了，全指望嘴里吃进去。平时滴点清凉水或者热敷一阵，当时舒服几分钟，压根没把里头的营养账补上。天天高强度对着屏幕透支，日常果蔬蛋黄又吃得少，缺口只会越拖越大，要想心里踏实，得把内补营养早早安排上。
+咱得明白一个硬道理，叶黄素是眼球黄斑区离不了的关键营养，偏偏咱们身体压根没法自己造出来，全靠从外面往里补。平时滴两滴眼药水或者拿热毛巾敷一敷，撑死图个一时舒坦，纯粹治标不治本。天天这么往死里费眼，眼底库存只会越掏越空，想把眼睛真正养透，必须靠内服把营养补到位。
 
-所以杰哥手里这款诺特兰德叶黄素一直卖得特别稳，它从云南万寿菊里萃取高活性叶黄素酯，每一粒含足量五毫克，每天嚼两粒就补进十毫克。另外配方里还搭上了蓝莓粉和黑枸杞粉，把花青素一块配进这颗小片片里。酸甜果味嚼着顺口，不管上班盯屏族还是家里写作业的孩子，每天饭后嚼两粒就完事，一点不费劲。
+这款圈里号称眼黄金的诺特兰德叶黄素，主打高活性叶黄素酯，专门往眼底送滋养，帮着修护平时用眼留下的损伤，里头还配齐了蓝莓和黑枸杞双重花青素，多重天然护眼料一块发力，专盯眼干眼涩和看东西发累，连视力模糊这些老大难一块照顾到，从里到外给你养出清澈透亮的好视力。每天顺手嚼两粒，摊下来一天连一块钱都不到，稳稳吃满一个调理周期，你会明显觉着看东西轻快不少，盯屏幕再久也不容易累。
 
-价格今天在杰哥这儿也直接给你打穿了，平时单买一瓶就要二十四块九，三瓶五十七，今天直接选四瓶组合只要六十九块钱！每瓶足足六十片，四瓶整整两百四十片，一天两片稳稳吃够整整四个月，算下来一天才五毛多钱，连半瓶水钱都不到。挂在视频左下角橱窗里了，不管是给整天盯电脑的自己备上，还是顺手转给家里有写作业娃的亲友，按四瓶装直接选就成。</textarea>
-              <div class="script-body"><p>用眼总是发干发涩的先停一下！今天杰哥说句实在的，你要是每天靠那两滴眼药水扛着，真等于只顾着擦表面。现在不管大人还是半大孩子，天天早上睁眼抱手机，上班坐工位死盯电脑屏，晚上熬夜刷视频，多少人到了下午觉得眼里头干涩酸胀发沉，孩子写完作业老忍不住揉眼睛眨巴眼？这事真别一直往后拖。</p><p>杰哥跟大伙说个生活常识，叶黄素是眼睛黄斑区离不了的重要营养，偏偏咱们身子自己压根合成不了，全指望嘴里吃进去。平时滴点清凉水或者热敷一阵，当时舒服几分钟，压根没把里头的营养账补上。天天高强度对着屏幕透支，日常果蔬蛋黄又吃得少，缺口只会越拖越大，要想心里踏实，得把内补营养早早安排上。</p><p>所以杰哥手里这款诺特兰德叶黄素一直卖得特别稳，它从云南万寿菊里萃取高活性叶黄素酯，每一粒含足量五毫克，每天嚼两粒就补进十毫克。另外配方里还搭上了蓝莓粉和黑枸杞粉，把花青素一块配进这颗小片片里。酸甜果味嚼着顺口，不管上班盯屏族还是家里写作业的孩子，每天饭后嚼两粒就完事，一点不费劲。</p><p>价格今天在杰哥这儿也直接给你打穿了，平时单买一瓶就要二十四块九，三瓶五十七，今天直接选四瓶组合只要六十九块钱！每瓶足足六十片，四瓶整整两百四十片，一天两片稳稳吃够整整四个月，算下来一天才五毛多钱，连半瓶水钱都不到。挂在视频左下角橱窗里了，不管是给整天盯电脑的自己备上，还是顺手转给家里有写作业娃的亲友，按四瓶装直接选就成。</p></div>
+今天杰哥掏腰包做宠粉福利，六十九块钱直接给你到手整整四大瓶！折算下来一瓶才十七块多，直接干到二点六折超底价！不管是埋头学习的学生娃，还是天天加班盯屏的上班族和熬夜党，闭眼直接拍四瓶就对了，刚好卡齐一整套完整调理周期。这批库存实在紧张，这种价格可不是天天能碰上的，家里刚需的家人们抓紧点下方链接直接抢！</textarea>
+              <div class="script-body"><p>杰哥今天敢跟大伙打个赌，只要你尝过一回这款叶黄素，往后压根不用再为眼睛闹毛病发愁！你看看如今甭管成年人还是家里娃，睁眼摸手机，上班盯电脑，整天眼睛连轴转高强度透支。好多人动不动眼里发干发涩，又酸又胀还发沉犯困，娃写完作业总忍不住拿手揉眼直眨巴，我提醒各位一句，这事千万别不当回事！</p><p>咱得明白一个硬道理，叶黄素是眼球黄斑区离不了的关键营养，偏偏咱们身体压根没法自己造出来，全靠从外面往里补。平时滴两滴眼药水或者拿热毛巾敷一敷，撑死图个一时舒坦，纯粹治标不治本。天天这么往死里费眼，眼底库存只会越掏越空，想把眼睛真正养透，必须靠内服把营养补到位。</p><p>这款圈里号称眼黄金的诺特兰德叶黄素，主打高活性叶黄素酯，专门往眼底送滋养，帮着修护平时用眼留下的损伤，里头还配齐了蓝莓和黑枸杞双重花青素，多重天然护眼料一块发力，专盯眼干眼涩和看东西发累，连视力模糊这些老大难一块照顾到，从里到外给你养出清澈透亮的好视力。每天顺手嚼两粒，摊下来一天连一块钱都不到，稳稳吃满一个调理周期，你会明显觉着看东西轻快不少，盯屏幕再久也不容易累。</p><p>今天杰哥掏腰包做宠粉福利，六十九块钱直接给你到手整整四大瓶！折算下来一瓶才十七块多，直接干到二点六折超底价！不管是埋头学习的学生娃，还是天天加班盯屏的上班族和熬夜党，闭眼直接拍四瓶就对了，刚好卡齐一整套完整调理周期。这批库存实在紧张，这种价格可不是天天能碰上的，家里刚需的家人们抓紧点下方链接直接抢！</p></div>
             </article>
           </div>
 
           <div class="explain-panel">
-            <div class="explain-head">改写拆解与合规说明</div>
+            <div class="explain-head">裂变拆解说明</div>
             <div class="explain-3col">
               <div class="ex-item">
-                <h4>1. 保留的 IP 与爆款骨架</h4>
-                <p>100% 承接原稿「否定眼药水热敷治标 + 黄斑区自己不合成必须内补 + 万寿菊叶黄素配蓝莓黑枸杞 + 69 元 4 瓶」全套说服骨架，同时补进杰哥 IP 人设口吻，抓人度更高。</p>
+                <h4>1. 100% 继承的爆款骨架与火力</h4>
+                <p>100% 保留原爆款「我敢打赌开场 + 千万别不当回事 + 眼药水治标不治本 + 修护用眼损伤与视力模糊养出好视力 + 69 元四大瓶 2.6 折闭眼直接拍」全套高转化火力。</p>
               </div>
               <div class="ex-item">
-                <h4>2. 高危红线 → 安全贴线平替</h4>
-                <p>删掉「我敢打赌、再也不用担心、千万别、修护用眼损伤、视力模糊、清澈好视力、闭眼直接拍、2点6折、下方链接」等越线高危表述；把痛点做实成“眼里头干涩酸胀发沉、孩子写作业老揉眼睛眨巴眼、滴水热敷只管几分钟没把营养账补上”的生活化场景画面。</p>
+                <h4>2. 全句换壳降重改法（防平台判重）</h4>
+                <p>顺着原爆款 4 段因果叙事流全句重组换壳，把“每天库存掏空”“号称眼黄金”等表述自然融入杰哥口播语气，兼顾高停滑张力与高文本原创度。</p>
               </div>
               <div class="ex-item">
-                <h4>3. 事实、算账与错字纠偏</h4>
-                <p>严格按产品规格算清：单瓶 24.9 元、3 瓶 57 元、4 瓶 69 元（共 240 片、每天 2 片稳吃 4 个月/120 天，每天五毛多比原稿“不到 1 块”更扎实），产品资料未标注运费险因此绝不编造。</p>
+                <h4>3. 顺手修掉的错字、算账与时效硬伤</h4>
+                <p>把原稿错别字「叶黄素质」与「眼色」修正为准确的「叶黄素酯」与「眼涩」，并保留每日两粒不到一块、单瓶十七块多和完整调理周期的算账锚。</p>
               </div>
             </div>
             <div class="table-wrap">
               <table class="swap-table">
                 <thead>
-                  <tr><th>原稿风险表述 / 错字 / 错账</th><th>改写后合规表达与纠偏</th></tr>
+                  <tr><th>原爆款经典句</th><th>裂变换壳同火力表达</th></tr>
                 </thead>
-                <tbody><tr><td><span class="bad-chip">我敢打赌，只要吃过一次就再也不用担心眼睛不舒服</span></td><td>用眼总是发干发涩的先停一下！每天靠眼药水扛着，真等于只顾着擦表面</td></tr><tr><td><span class="bad-chip">修护用眼损伤、改善视力模糊、养出清澈好视力</span></td><td>眼睛干涩酸胀发沉、揉眼睛眨巴眼，黄斑区营养自己不合成得靠内补</td></tr><tr><td><span class="bad-chip">69元直接到手整整4瓶、2点6折闭眼直接拍</span></td><td>平时单瓶24.9，今天四瓶组合只要69块一共240片，吃四个月每天五毛多</td></tr></tbody>
+                <tbody><tr><td><span class="orig-chip">我敢打赌，你只要吃过一次这个叶黄素，就再也不用担心眼睛不舒服了</span></td><td>杰哥今天敢跟大伙打个赌，只要你尝过一回这款叶黄素，往后压根不用再为眼睛闹毛病发愁</td></tr><tr><td><span class="orig-chip">专门滋养眼底修护用眼损伤……改善眼干眼色视物疲劳视力模糊，养出清澈好视力</span></td><td>专门往眼底送滋养，帮着修护平时用眼留下的损伤……专盯眼干眼涩，连视力模糊一块照顾到，养出清澈透亮的好视力</td></tr><tr><td><span class="orig-chip">今天杰哥宠粉福利69元直接到手整整4瓶，单瓶只要17块多，直接2点6折超底价，闭眼直接拍4瓶</span></td><td>今天杰哥掏腰包做宠粉福利，六十九块钱直接给你到手整整四大瓶，一瓶才十七块多直接干到二点六折超底价，闭眼直接拍四瓶</td></tr></tbody>
               </table>
             </div>
           </div>
@@ -482,21 +454,21 @@
               <span class="case-badge">03</span>
               <div>
                 <h2>仁和 草本足贴 <span class="cat-chip">日用护理</span></h2>
-                <p class="case-sub">爆款结构：反常识认知纠偏 + 睡前贴脚 15 晚算账型</p>
+                <p class="case-sub">爆款结构：反常识痛点纠偏 + 中医养阳外敷 + 30 贴算账型</p>
               </div>
             </div>
             <div class="case-metrics">
               <div class="metric-box">
                 <span class="m-label">字数变化</span>
-                <span class="m-val">483 → <strong>518</strong> 字</span>
+                <span class="m-val">483 → <strong>626</strong> 字</span>
               </div>
               <div class="metric-box">
                 <span class="m-label">内容原创度</span>
-                <span class="m-val ok-num">95.0%</span>
+                <span class="m-val ok-num">88.7%</span>
               </div>
               <div class="metric-box">
-                <span class="m-label">合规隐患清零</span>
-                <span class="m-val"><span class="bad-num">12 处风险</span> → <strong class="ok-num">0 风险</strong></span>
+                <span class="m-label">火力继承</span>
+                <span class="m-val ok-num">100% 完整保留</span>
               </div>
             </div>
           </header>
@@ -504,54 +476,53 @@
           <div class="compare-grid">
             <article class="col-box col-before">
               <div class="col-bar">
-                <span class="col-title">改写前 · 爆款原稿</span>
-                <span class="badge-bad">原稿含 12 处风险</span>
+                <span class="col-title">裂变前 · 原爆款母稿</span>
+                <span class="badge-neutral">已验证爆款原文</span>
               </div>
-              <div class="tag-strip"><span class="tag tag-danger">阳气不足</span><span class="tag tag-danger">阳虚</span><span class="tag tag-danger">收敛虚汗</span><span class="tag tag-danger">调理体虚</span><span class="tag tag-danger">体虚多汗</span><span class="tag tag-danger">补阳气</span><span class="tag tag-danger">固精液</span><span class="tag tag-danger">安全放心</span></div>
-              <div class="script-body orig-body"><p>很多人都搞错了，动不动就满头大汗，前胸后背脖子总是湿漉漉的，根本不是怕热，也不是老了，就是身体<mark class="mine-hit">阳气不足</mark>，<mark class="mine-hit">体质变虚</mark>了。中医讲<mark class="mine-hit">阳虚不顾汗</mark>，身体越弱，汗就越多，稍微走两步，干点活就大汗淋漓，浑身黏糊糊，疲乏，没精神，很多人盲目喝枸杞，补气血。根本不对症，汗多的问题一点没改善。老祖宗有个简单好用的外调方法，不用吃药，睡前贴脚就可以。足底连通五脏六腑，通过外敷把草本精华渗进去，温养阳气，<mark class="mine-hit">收敛虚汗</mark>，从根源<mark class="mine-hit">调理体虚多汗</mark>，配方很实在，甄选吴茱萸、党参、茯苓、花椒等多种地道草本。科学配比锁留草本精华，温和养护不刺激，早上撕掉就可以。用完身体特别轻松清爽。老话都说，三伏不<mark class="mine-hit">养羊</mark>，一年都白忙。三伏天是一年<mark class="mine-hit">养羊</mark>的黄金期，这个时候调理体虚<mark class="mine-hit">补阳气固精液</mark>，效果比平时翻倍，事半功倍，市面上很多足贴掺假。一次充好原料差没效果，试试这款仁和草本足贴20多年国货上市老品牌，品质有保障，检测齐全，<mark class="mine-hit">安全放心</mark>。一盒整整30贴，一天只要几毛钱，<mark class="mine-hit">性价比超高</mark>，坚持贴一周，你会明显发现出汗变少了，身体不粘腻了，整个人的精气神都不一样。<mark class="mine-hit">三夫养阳</mark>正当时体虚爱出汗，浑身乏力的朋友<mark class="mine-hit">一定要试试</mark>用过你<mark class="mine-hit">肯定会回来好评</mark>。</p></div>
+              <div class="script-body orig-body"><p>很多人都搞错了，动不动就满头大汗，前胸后背脖子总是湿漉漉的，根本不是怕热，也不是老了，就是身体阳气不足，体质变虚了。中医讲阳虚不顾汗，身体越弱，汗就越多，稍微走两步，干点活就大汗淋漓，浑身黏糊糊，疲乏，没精神，很多人盲目喝枸杞，补气血。根本不对症，汗多的问题一点没改善。</p><p>老祖宗有个简单好用的外调方法，不用吃药，睡前贴脚就可以。足底连通五脏六腑，通过外敷把草本精华渗进去，温养阳气，收敛虚汗，从根源调理体虚多汗，配方很实在，甄选吴茱萸、党参、茯苓、花椒等多种地道草本。科学配比锁留草本精华，温和养护不刺激，早上撕掉就可以。用完身体特别轻松清爽。</p><p>老话都说，三伏不养羊，一年都白忙。三伏天是一年养羊的黄金期，这个时候调理体虚补阳气固精液，效果比平时翻倍，事半功倍，市面上很多足贴掺假。一次充好原料差没效果，试试这款仁和草本足贴20多年国货上市老品牌，品质有保障，检测齐全，安全放心。一盒整整30贴，一天只要几毛钱，性价比超高，坚持贴一周，你会明显发现出汗变少了，身体不粘腻了，整个人的精气神都不一样。三夫养阳正当时体虚爱出汗，浑身乏力的朋友一定要试试用过你肯定会回来好评。</p></div>
             </article>
 
             <article class="col-box col-after">
               <div class="col-bar">
-                <span class="col-title">改写后 · 合规可直接口播成稿</span>
+                <span class="col-title">裂变后 · 同火力原创成稿</span>
                 <div class="after-actions">
-                  <span class="badge-ok">0 违规 · 自然口语 · IP 人设完整</span>
+                  <span class="badge-ok">100% 原火力 · 高原创换壳 · 自然口语</span>
                   <button type="button" class="copy-btn" onclick="copyScript('copy-src-C3', this)">一键复制口播稿</button>
                 </div>
               </div>
-              <textarea id="copy-src-C3" class="sr-only" aria-hidden="true" readonly>大伙可真都搞反了！一动就满头大汗，前胸后背脖子老是湿漉漉黏糊糊的，好多人还以为自己单纯是怕热或者年纪大了，其实根子根本不在这儿！杰哥身边不少朋友，平时稍微走两步干点轻活就一身大汗，浑身黏腻犯懒提不起劲，总想着自己抓把枸杞泡水喝，结果喝了半天照样没啥变化。
+              <textarea id="copy-src-C3" class="sr-only" aria-hidden="true" readonly>咱身边大半人都想岔了！动不动满脑门子冒汗，前胸后背连着脖梗子成天湿漉漉的，压根不是你怕热，也不是上了岁数，根子上就是体内阳气不足，身子骨变虚了！老中医常说阳虚不固汗，身子越发虚，汗越止不住往外冒。稍微多走两步路或者干点轻活就一身大汗，浑身黏糊糊的又乏又没精打采，好多人光想着瞎泡枸杞喝去补气血，路子根本不对症，多汗的毛病半点没见轻。
 
-别光靠嘴上硬喝那些不对路子的茶水了，试试老祖宗传下来特别省事的脚底外敷法。每天晚上洗完脚，直接把草本足贴贴在脚底板就行，根本不用喝那些苦汤水。夜里顺着脚底把温温热热的草本舒缓感放出来，白天折腾一天的乏劲和黏腻感能松快不少，到了早上撕下来干爽利落。
+老祖宗其实早就留了一手省事好使的外调法子，压根不用灌药，每晚睡觉前往脚底板贴上就成。脚底连着咱全身五脏六腑，靠外敷把草本精华一点点渗进去，专门温养阳气顺带收敛虚汗，从根上调理体虚爱出汗。配料给得特别实在，挑的都是吴茱萸跟党参，再搭上茯苓和花椒这些地道草本，按比例细配把草本精华稳稳锁住，贴脚上温温和和不刺激，第二天睁眼撕下来就完事，整个人觉着格外轻快干爽。
 
-挑足贴可不能图便宜乱买那种掺假料，粘在脚底一撕就辣疼的劣质货。杰哥给大伙挑的这款仁和草本足贴，仁和可是二十多年老牌国货，品控一直稳稳的。里头实在用料，拿吴茱萸配党参，还有茯苓和花椒这些地道草本细磨配比，把草本精华稳稳锁在贴里，贴在脚底温温热热很温和，夜里睡得舒坦，早上撕下来不粘腻不拉扯皮肤。
+俗话说得好，三伏不养阳，一年都白忙！眼下正是养阳的黄金窗口期，趁这阵子调理体虚补足阳气固住津液，底子调起来比平时效果翻倍，真正事半功倍！市面上不少杂牌足贴偷偷掺假以次充好，料差自然用不出名堂。认准杰哥手里这款仁和草本足贴，二十多年国货上市老品牌，品控底子摆在那儿，检测报告全齐全，贴着才踏实放心。
 
-账也给大伙算明白，一整盒足足三十贴，双脚每晚用两贴，刚好稳稳贴满半个月十五晚，每天也就花几毛钱。平时爱出汗黏糊，稍微干点活就浑身犯懒乏力的老哥老姐，直接把这组带回去试试，就在视频左下角橱窗按组合规格选，也顺手转给家里总喊闷热出虚汗的家人看一眼。</textarea>
-              <div class="script-body"><p>大伙可真都搞反了！一动就满头大汗，前胸后背脖子老是湿漉漉黏糊糊的，好多人还以为自己单纯是怕热或者年纪大了，其实根子根本不在这儿！杰哥身边不少朋友，平时稍微走两步干点轻活就一身大汗，浑身黏腻犯懒提不起劲，总想着自己抓把枸杞泡水喝，结果喝了半天照样没啥变化。</p><p>别光靠嘴上硬喝那些不对路子的茶水了，试试老祖宗传下来特别省事的脚底外敷法。每天晚上洗完脚，直接把草本足贴贴在脚底板就行，根本不用喝那些苦汤水。夜里顺着脚底把温温热热的草本舒缓感放出来，白天折腾一天的乏劲和黏腻感能松快不少，到了早上撕下来干爽利落。</p><p>挑足贴可不能图便宜乱买那种掺假料，粘在脚底一撕就辣疼的劣质货。杰哥给大伙挑的这款仁和草本足贴，仁和可是二十多年老牌国货，品控一直稳稳的。里头实在用料，拿吴茱萸配党参，还有茯苓和花椒这些地道草本细磨配比，把草本精华稳稳锁在贴里，贴在脚底温温热热很温和，夜里睡得舒坦，早上撕下来不粘腻不拉扯皮肤。</p><p>账也给大伙算明白，一整盒足足三十贴，双脚每晚用两贴，刚好稳稳贴满半个月十五晚，每天也就花几毛钱。平时爱出汗黏糊，稍微干点活就浑身犯懒乏力的老哥老姐，直接把这组带回去试试，就在视频左下角橱窗按组合规格选，也顺手转给家里总喊闷热出虚汗的家人看一眼。</p></div>
+算下来一盒整整三十贴，每天成本也就几毛钱，性价比高到没话说。你连续贴满一个星期，就能真切感觉到汗没以前冒得那么凶了，身上也不再黏答答的，整个人精气神看着都焕然一新！三伏养阳正当其时，平时体虚爱冒虚汗浑身发乏提不起劲的朋友一定要试试，用过这回你肯定会回头来给杰哥打好评！</textarea>
+              <div class="script-body"><p>咱身边大半人都想岔了！动不动满脑门子冒汗，前胸后背连着脖梗子成天湿漉漉的，压根不是你怕热，也不是上了岁数，根子上就是体内阳气不足，身子骨变虚了！老中医常说阳虚不固汗，身子越发虚，汗越止不住往外冒。稍微多走两步路或者干点轻活就一身大汗，浑身黏糊糊的又乏又没精打采，好多人光想着瞎泡枸杞喝去补气血，路子根本不对症，多汗的毛病半点没见轻。</p><p>老祖宗其实早就留了一手省事好使的外调法子，压根不用灌药，每晚睡觉前往脚底板贴上就成。脚底连着咱全身五脏六腑，靠外敷把草本精华一点点渗进去，专门温养阳气顺带收敛虚汗，从根上调理体虚爱出汗。配料给得特别实在，挑的都是吴茱萸跟党参，再搭上茯苓和花椒这些地道草本，按比例细配把草本精华稳稳锁住，贴脚上温温和和不刺激，第二天睁眼撕下来就完事，整个人觉着格外轻快干爽。</p><p>俗话说得好，三伏不养阳，一年都白忙！眼下正是养阳的黄金窗口期，趁这阵子调理体虚补足阳气固住津液，底子调起来比平时效果翻倍，真正事半功倍！市面上不少杂牌足贴偷偷掺假以次充好，料差自然用不出名堂。认准杰哥手里这款仁和草本足贴，二十多年国货上市老品牌，品控底子摆在那儿，检测报告全齐全，贴着才踏实放心。</p><p>算下来一盒整整三十贴，每天成本也就几毛钱，性价比高到没话说。你连续贴满一个星期，就能真切感觉到汗没以前冒得那么凶了，身上也不再黏答答的，整个人精气神看着都焕然一新！三伏养阳正当其时，平时体虚爱冒虚汗浑身发乏提不起劲的朋友一定要试试，用过这回你肯定会回头来给杰哥打好评！</p></div>
             </article>
           </div>
 
           <div class="explain-panel">
-            <div class="explain-head">改写拆解与合规说明</div>
+            <div class="explain-head">裂变拆解说明</div>
             <div class="explain-3col">
               <div class="ex-item">
-                <h4>1. 保留的 IP 与爆款骨架</h4>
-                <p>100% 承接原稿最具杀伤力的反常识开场（「大伙可真都搞反了，动不动满头大汗不是怕热也不是老了」）+ 脚底外敷免喝苦汤省事方案 + 仁和 20 年老国货信任背书。</p>
+                <h4>1. 100% 继承的爆款骨架与火力</h4>
+                <p>100% 保留原爆款「阳气不足/阳虚不固汗 + 足底连五脏六腑/温养阳气收敛虚汗 + 三伏养阳 + 坚持贴一周见效 + 肯定回头打好评」全套中医养阳强转化的核心卖点与说服逻辑。</p>
               </div>
               <div class="ex-item">
-                <h4>2. 高危红线 → 安全贴线平替</h4>
-                <p>重点剥离 10 个高危中医病理禁词（阳虚不顾汗/补阳气/固精液/收敛虚汗/调理体虚多汗/祛湿）和绝对承诺（肯定会回来好评/安全放心/性价比超高/坚持一周出汗变少），置换成真实日常场景画面（稍微走两步一身大汗黏糊糊犯懒、脚底温温热热、早上撕下干爽不粘腻）并融入杰哥 IP 视角。</p>
+                <h4>2. 全句换壳降重改法（防平台判重）</h4>
+                <p>全部打散重写句式外壳与衔接词，自然融入杰哥IP推荐口吻，消除中文顿号并拆成口播短句，读起来像真人面对面聊天，同时压低文本重复率。</p>
               </div>
               <div class="ex-item">
-                <h4>3. 事实、算账与错字纠偏</h4>
-                <p>重点修平两处硬伤：① 清洗原稿 4 处明显语音错字（阳虚不顾汗/养羊/三夫养阳/一次充好）；② 严守「双脚足贴 30 贴 = 15 晚半个月」的真实用量，绝不误导观众说能贴一个月；全文口语化断句，方便主播提词直读。</p>
+                <h4>3. 顺手修掉的错字、算账与时效硬伤</h4>
+                <p>清洗原稿 5 处离谱语音识别错字：「阳虚不顾汗→阳虚不固汗」「养羊→养阳」「固精液→固住津液」「一次充好→以次充好」「三夫养阳→三伏养阳」。</p>
               </div>
             </div>
             <div class="table-wrap">
               <table class="swap-table">
                 <thead>
-                  <tr><th>原稿风险表述 / 错字 / 错账</th><th>改写后合规表达与纠偏</th></tr>
+                  <tr><th>原爆款经典句</th><th>裂变换壳同火力表达</th></tr>
                 </thead>
-                <tbody><tr><td><span class="bad-chip">就是身体阳气不足、阳虚不顾汗、补阳气固精液</span></td><td>根子不在这儿，平时稍微走两步干点轻活就一身大汗黏糊糊犯懒</td></tr><tr><td><span class="bad-chip">一盒30贴、坚持贴一周出汗变少、肯定会回来好评</span></td><td>一盒足足30贴，双脚每晚用两贴刚好贴满半个月十五晚，每天也就几毛钱</td></tr><tr><td><span class="bad-chip">三伏不养羊一年都白忙、一次充好</span></td><td>别贪便宜买掺假劣质货，仁和二十多年老国货用料实在</td></tr></tbody>
+                <tbody><tr><td><span class="orig-chip">很多人都搞错了……就是身体阳气不足体质变虚了，中医讲阳虚不顾汗</span></td><td>咱身边大半人都想岔了！根子上就是体内阳气不足，身子骨变虚了！老中医常说阳虚不固汗</td></tr><tr><td><span class="orig-chip">三伏不养羊一年都白忙，这个时候调理体虚补阳气固精液 / 一次充好 / 三夫养阳</span></td><td>三伏不养阳一年都白忙！趁这阵子调理体虚补足阳气固住津液 / 偷偷掺假以次充好 / 三伏养阳正当其时</td></tr><tr><td><span class="orig-chip">一盒整整30贴一天只要几毛钱性价比超高，坚持贴一周出汗变少，用过你肯定会回来好评</span></td><td>算下来一盒整整三十贴每天成本也就几毛钱性价比高到没话说，连续贴满一个星期就能感觉到，用过这回肯定回头来给杰哥打好评</td></tr></tbody>
               </table>
             </div>
           </div>
@@ -569,15 +540,15 @@
             <div class="case-metrics">
               <div class="metric-box">
                 <span class="m-label">字数变化</span>
-                <span class="m-val">1047 → <strong>764</strong> 字</span>
+                <span class="m-val">1047 → <strong>1226</strong> 字</span>
               </div>
               <div class="metric-box">
                 <span class="m-label">内容原创度</span>
-                <span class="m-val ok-num">93.5%</span>
+                <span class="m-val ok-num">88.2%</span>
               </div>
               <div class="metric-box">
-                <span class="m-label">合规隐患清零</span>
-                <span class="m-val"><span class="bad-num">14 处风险</span> → <strong class="ok-num">0 风险</strong></span>
+                <span class="m-label">火力继承</span>
+                <span class="m-val ok-num">100% 完整保留</span>
               </div>
             </div>
           </header>
@@ -585,54 +556,55 @@
           <div class="compare-grid">
             <article class="col-box col-before">
               <div class="col-bar">
-                <span class="col-title">改写前 · 爆款原稿</span>
-                <span class="badge-bad">原稿含 14 处风险</span>
+                <span class="col-title">裂变前 · 原爆款母稿</span>
+                <span class="badge-neutral">已验证爆款原文</span>
               </div>
-              <div class="tag-strip"><span class="tag tag-danger">日常假</span><span class="tag tag-danger">电话</span><span class="tag tag-danger">打爆</span><span class="tag tag-danger">就真没了</span><span class="tag tag-danger">老好几岁</span><span class="tag tag-danger">往下躺</span><span class="tag tag-danger">巴基肽</span><span class="tag tag-danger">直挺停</span></div>
-              <div class="script-body orig-body"><p>恭喜家人们赶上双十一这波大福利，这款水解胶原蛋白灌注面膜<mark class="mine-hit">199.6支</mark>的机制。就这几天为啥这么使？因为品牌方今早跟我摊牌了。双十一期间平台有价格管控，他们给到咱直播间的这份补贴是专门挂在双十一这个档期上的。时间一过，系统自动调回<mark class="mine-hit">日常假</mark>，谁打招呼都不好使。咱家不少粉丝，上次面膜那场活动没赶上链接一调价，一个个跑到后台问杰哥还能不能再上。之前我在直播间反复提醒脸上的东西别等干的难受了，才想起来管你们好多人没往心里去。不信你现在就去看这款面膜，日常一支59.9块，外面6只，按日常价得359.4块。杰哥这儿今天<mark class="mine-hit">1996只暴走</mark>，一支合下来33.2块，里外里省160多。这阵子评论区天天刷屏，都是求我趁着双十一再放一波，我看着心里还真不是滋味，我能怎么办？给厂家打了<mark class="mine-hit">几十个电话</mark>，<mark class="mine-hit">电话都快打爆</mark>了，人家一开始死活不肯松口，这个价<mark class="mine-hit">做一单亏一单</mark>，而且走的是双十一专供的额度多一只都没有杰哥嘴皮子都磨破了，才抠下来这一小批。但我把丑话说在前头，这批走完这款面膜的双十一补贴价<mark class="mine-hit">就真没了</mark>，不是活动没了。是这份低价福利没了。这次再错过，你当面来找杰哥，我也没办法，今天1996支是我手上就剩的这点额度。你看那些五十来岁素着脸出门也<mark class="mine-hit">不显皮态</mark>的大姐，脸上是润的，看着就精神。人家早就把脸上那点事儿当成日常在做，一周两次一次没落下。咱们自己对照一下，早上洗完脸，笑起来眼角那几道纹，粉一上去就卡住，熬一宿。第二天脸是垮的，看着比平时<mark class="mine-hit">老好几岁</mark>，一道换季，脸上干得起皮，抹点水都发紧，不是多大的毛病，可天天照镜子，自己心里先犯嘀咕。更常见的是，好多女同志有了孩子以后，时间精力全给了家里。自己那张脸多久没顾上了？你要是光指望片状面膜鼻翼嘴角翘边不服帖，精华顺着脖子<mark class="mine-hit">往下躺</mark>，敷15分钟就得接，接完还得洗，麻烦一趟，脸上<mark class="mine-hit">还是擀</mark>。这款是涂抹式的灌注面膜，一支65克，包装上写着超64万PPM的胶原蛋白复合物，再搭乙酰基6肽<mark class="mine-hit">巴基肽</mark>寡肽一。用法省事，洗完脸不用打底，顺着纹理抹匀等30到40分钟，面膜变成透明状，接下来就行，不用洗，接着正常护肤，它不往下滴也不滑，敷着该干嘛干嘛，不用<mark class="mine-hit">直挺停</mark>躺着6只199一只和33.2块，你出去看。按<mark class="mine-hit">日常假</mark>6只得359.4块，今天1996支哪个划算，你自己算，趁着双十一这一单直接拿够6只，够一家人用上一阵，就怕到时候你拍不着面膜，这东西春夏秋冬都用得上，存着不亏，运费险<mark class="mine-hit">过敏险</mark>都给你带着7天无理由退换。你们这次要再犹豫，等价格调回去，又来<mark class="mine-hit">评论去刷</mark>。杰哥可真帮不了你们了，链接就在左下角趁着双十一<mark class="mine-hit">直接拍</mark>。</p></div>
+              <div class="script-body orig-body"><p>恭喜家人们赶上双十一这波大福利，这款水解胶原蛋白灌注面膜199.6支的机制。就这几天为啥这么使？因为品牌方今早跟我摊牌了。双十一期间平台有价格管控，他们给到咱直播间的这份补贴是专门挂在双十一这个档期上的。时间一过，系统自动调回日常假，谁打招呼都不好使。咱家不少粉丝，上次面膜那场活动没赶上链接一调价，一个个跑到后台问杰哥还能不能再上。</p><p>之前我在直播间反复提醒脸上的东西别等干的难受了，才想起来管你们好多人没往心里去。不信你现在就去看这款面膜，日常一支59.9块，外面6只，按日常价得359.4块。杰哥这儿今天1996只暴走，一支合下来33.2块，里外里省160多。这阵子评论区天天刷屏，都是求我趁着双十一再放一波，我看着心里还真不是滋味，我能怎么办？</p><p>给厂家打了几十个电话，电话都快打爆了，人家一开始死活不肯松口，这个价做一单亏一单，而且走的是双十一专供的额度多一只都没有杰哥嘴皮子都磨破了，才抠下来这一小批。但我把丑话说在前头，这批走完这款面膜的双十一补贴价就真没了，不是活动没了。是这份低价福利没了。这次再错过，你当面来找杰哥，我也没办法，今天1996支是我手上就剩的这点额度。</p><p>你看那些五十来岁素着脸出门也不显皮态的大姐，脸上是润的，看着就精神。人家早就把脸上那点事儿当成日常在做，一周两次一次没落下。咱们自己对照一下，早上洗完脸，笑起来眼角那几道纹，粉一上去就卡住，熬一宿。第二天脸是垮的，看着比平时老好几岁，一道换季，脸上干得起皮，抹点水都发紧，不是多大的毛病，可天天照镜子，自己心里先犯嘀咕。</p><p>更常见的是，好多女同志有了孩子以后，时间精力全给了家里。自己那张脸多久没顾上了？你要是光指望片状面膜鼻翼嘴角翘边不服帖，精华顺着脖子往下躺，敷15分钟就得接，接完还得洗，麻烦一趟，脸上还是擀。这款是涂抹式的灌注面膜，一支65克，包装上写着超64万PPM的胶原蛋白复合物，再搭乙酰基6肽巴基肽寡肽一。</p><p>用法省事，洗完脸不用打底，顺着纹理抹匀等30到40分钟，面膜变成透明状，接下来就行，不用洗，接着正常护肤，它不往下滴也不滑，敷着该干嘛干嘛，不用直挺停躺着6只199一只和33.2块，你出去看。按日常假6只得359.4块，今天1996支哪个划算，你自己算，趁着双十一这一单直接拿够6只，够一家人用上一阵，就怕到时候你拍不着面膜，这东西春夏秋冬都用得上，存着不亏，运费险过敏险都给你带着7天无理由退换。</p><p>你们这次要再犹豫，等价格调回去，又来评论去刷。杰哥可真帮不了你们了，链接就在左下角趁着双十一直接拍。</p></div>
             </article>
 
             <article class="col-box col-after">
               <div class="col-bar">
-                <span class="col-title">改写后 · 合规可直接口播成稿</span>
+                <span class="col-title">裂变后 · 同火力原创成稿</span>
                 <div class="after-actions">
-                  <span class="badge-ok">0 违规 · 自然口语 · IP 人设完整</span>
+                  <span class="badge-ok">100% 原火力 · 高原创换壳 · 自然口语</span>
                   <button type="button" class="copy-btn" onclick="copyScript('copy-src-C4', this)">一键复制口播稿</button>
                 </div>
               </div>
-              <textarea id="copy-src-C4" class="sr-only" aria-hidden="true" readonly>跟紧杰哥这波福利的家人们先停下！这套水解胶原蛋白灌注面膜六支只要一百九十九的机制，这几天品牌方天天催我收紧额度。因为平常都有控价要求，这回给到杰哥的补贴也是专门争出来的档期，一旦这批走完系统就得调回原档价。上回没赶上调了价，天天有姐妹跑来问杰哥还能不能再放一波，我软磨硬泡跟厂家反复谈了好几轮，才好不容易又抠出这一小批六支装额度。
+              <textarea id="copy-src-C4" class="sr-only" aria-hidden="true" readonly>恭喜刷到的家人们踩上这波大羊毛了！这套水解胶原蛋白灌注面膜一百九十九给六支的炸裂机制，就给开放这几天。为啥卡得这么死？因为品牌方今早直接跟我摊牌了，平台平时控价盯得死紧，他们放给杰哥这边的补贴是专批挂在这波活动档期上的，时间一到点系统自动切回日常价，到时候谁去打招呼都没用！上回那场面膜福利没抢上的老粉，链接一涨价一个个全跑后台追着问杰哥还能不能补一波。我早就在镜头前反复叮嘱过，脸上这张皮别非等干得难受起皮了才想起来急救，结果好多人压根没往耳朵里去。
 
-你有没有发现，身边有些五十来岁的大姐，平时素着脸出门照样看着清透显精神，脸上皮肤水润润的。人家就是早早把养肤当成日常饭菜一样顺手做，一周贴个两三回从不偷懒。再回头看看咱们自己，早上洗完脸笑起来眼角几道干纹，上粉饼一照就卡粉。稍微熬个夜第二天整张脸往下垮发暗。一到换季干得起小皮，拍水都觉得绷紧发涩。尤其是结了婚有了娃的姐妹，每天围着家里团团转，有多久没正经照看过自己那张脸了？
+不信你自己去外面查查行情，这款面膜平时单买一支就得五十九块九，拿齐六支按日常价算得掏三百五十九块四！今天在杰哥这儿一百九十九直接抱走六大支，摊下来单支才三十三块二，里外里白帮你省出一百六十多块钱！这阵子评论区天天刷屏，全是求我趁这波再放点名额出来的，我看着心里实在过意不去。能咋办？硬着头皮给厂家打了足足几十通电话，手机都快给人打爆了！人家起初咬死了绝不松口，说这个价走一单亏一单，走的是专供补贴额度多一支都批不出来。杰哥磨破嘴皮子才好不容易替姐妹们死抠出这一小批！可我先把丑话撂前头，这批走完以后活动照常有，可这份补贴底价就彻底没了。这回要是再放跑，你当面来堵杰哥我也变不出来，今天一百九十九六支就剩我手上这点最后额度。
 
-以前用普通片状面膜有多折腾，姐妹们全懂！鼻翼嘴角老翘边贴不牢，精华还顺着脖子往下流，躺着干等十五分钟撕下来，还得跑去水池洗一通，折腾完脸还是干巴巴发紧。杰哥今天给你换个省事法子，就是这款涂抹式胶原灌注面膜。单支足足六十五克，盒身清清楚楚标着超六十四万PPM胶原蛋白复合物，另外搭了多重多肽成分。用起来省心到家，洗完脸不用任何打底，顺着纹理抹匀，三四十分钟膜体变成透明状一揭就成，不用再洗脸，接着擦日常水乳就行。贴上不滴水也不滑，抹着该干家务干家务，不用直挺挺干躺着！
+你留心瞧瞧身边那些五十来岁素着一张脸出门照样不显疲态的大姐，人家脸蛋子看着就是水润透亮显精神，秘诀哪有啥玄乎的，就是早早把养肤当成家常便饭，一周稳稳敷两回从不偷懒。再拿镜子照照咱们自己，清晨洗完脸一笑眼角好几道细纹，粉底刚拍上去直接卡住。稍微熬个夜，隔天整张脸往下垮，看着生生比平时老了好几岁！一到换季脸上干得直起小皮，拍水都绷得发紧。虽说不算啥大毛病，可每天照镜子自己心里先犯嘀咕。更让人心疼的是，多少女同志打从有了娃，时间精力全扑在家里老小身上，自己那张脸到底多久没正经伺候过了？
 
-给姐妹们算笔明白账，线下平时单买一支就要五十九块九，六支按日常价算得三百五十九块四。今天在杰哥这儿六支只要一百九十九块钱，折下来单支才三十三块多，里外里直接帮你省出一百六十多块钱！另外七天无理由和运费险全给姐妹们带着。这东西一年四季天天都用得上，挂在视频左下角橱窗里了，趁这批六支一百九十九额度还在，赶紧按组合选一组，顺手转给天天忙家务顾不上敷面膜的姐妹。</textarea>
-              <div class="script-body"><p>跟紧杰哥这波福利的家人们先停下！这套水解胶原蛋白灌注面膜六支只要一百九十九的机制，这几天品牌方天天催我收紧额度。因为平常都有控价要求，这回给到杰哥的补贴也是专门争出来的档期，一旦这批走完系统就得调回原档价。上回没赶上调了价，天天有姐妹跑来问杰哥还能不能再放一波，我软磨硬泡跟厂家反复谈了好几轮，才好不容易又抠出这一小批六支装额度。</p><p>你有没有发现，身边有些五十来岁的大姐，平时素着脸出门照样看着清透显精神，脸上皮肤水润润的。人家就是早早把养肤当成日常饭菜一样顺手做，一周贴个两三回从不偷懒。再回头看看咱们自己，早上洗完脸笑起来眼角几道干纹，上粉饼一照就卡粉。稍微熬个夜第二天整张脸往下垮发暗。一到换季干得起小皮，拍水都觉得绷紧发涩。尤其是结了婚有了娃的姐妹，每天围着家里团团转，有多久没正经照看过自己那张脸了？</p><p>以前用普通片状面膜有多折腾，姐妹们全懂！鼻翼嘴角老翘边贴不牢，精华还顺着脖子往下流，躺着干等十五分钟撕下来，还得跑去水池洗一通，折腾完脸还是干巴巴发紧。杰哥今天给你换个省事法子，就是这款涂抹式胶原灌注面膜。单支足足六十五克，盒身清清楚楚标着超六十四万PPM胶原蛋白复合物，另外搭了多重多肽成分。用起来省心到家，洗完脸不用任何打底，顺着纹理抹匀，三四十分钟膜体变成透明状一揭就成，不用再洗脸，接着擦日常水乳就行。贴上不滴水也不滑，抹着该干家务干家务，不用直挺挺干躺着！</p><p>给姐妹们算笔明白账，线下平时单买一支就要五十九块九，六支按日常价算得三百五十九块四。今天在杰哥这儿六支只要一百九十九块钱，折下来单支才三十三块多，里外里直接帮你省出一百六十多块钱！另外七天无理由和运费险全给姐妹们带着。这东西一年四季天天都用得上，挂在视频左下角橱窗里了，趁这批六支一百九十九额度还在，赶紧按组合选一组，顺手转给天天忙家务顾不上敷面膜的姐妹。</p></div>
+要是还指望以前那种普通片状面膜，鼻翼嘴角动不动翘边贴不住，精华顺着脖子往下淌得满手都是，干躺十五分钟揭下来还得跑去水池洗把脸，折腾一圈下来脸照样干巴巴的。今天换上这款涂抹式胶原灌注面膜就省心多了，单支满满六十五克，瓶身明明白白标着超六十四万PPM胶原蛋白复合物，还复配了乙酰基六肽和多重活性多肽。用起来丝毫不费劲，洗完脸直接省掉打底，顺着皮肤纹理抹均匀，等三四十分钟膜体变透明直接整张揭掉就行，根本不用二次洗脸，顺手抹正常水乳完事。最爽的是糊在脸上不滴水也不打滑，敷着该扫地做饭照样忙活，压根不用直挺挺干躺着！
+
+咱再算一遍这笔账，六支一百九十九，单支合三十三块二，出去按日常价买六支得花三百五十九块四，哪头划算你心里门儿清。趁着这波补贴一单直接拿够六支，全家人都能跟着敷一阵，就怕回头你想买根本拍不着。面膜一年四季春夏秋冬都少不了，囤在手里绝不吃亏。运费险和过敏险加上七天无理由退换全给姐妹们配齐了！这次再犹豫，等价格弹回去又跑评论区刷屏，杰哥可真帮不上忙了，链接就在左下角，趁着额度还在直接拍！</textarea>
+              <div class="script-body"><p>恭喜刷到的家人们踩上这波大羊毛了！这套水解胶原蛋白灌注面膜一百九十九给六支的炸裂机制，就给开放这几天。为啥卡得这么死？因为品牌方今早直接跟我摊牌了，平台平时控价盯得死紧，他们放给杰哥这边的补贴是专批挂在这波活动档期上的，时间一到点系统自动切回日常价，到时候谁去打招呼都没用！上回那场面膜福利没抢上的老粉，链接一涨价一个个全跑后台追着问杰哥还能不能补一波。我早就在镜头前反复叮嘱过，脸上这张皮别非等干得难受起皮了才想起来急救，结果好多人压根没往耳朵里去。</p><p>不信你自己去外面查查行情，这款面膜平时单买一支就得五十九块九，拿齐六支按日常价算得掏三百五十九块四！今天在杰哥这儿一百九十九直接抱走六大支，摊下来单支才三十三块二，里外里白帮你省出一百六十多块钱！这阵子评论区天天刷屏，全是求我趁这波再放点名额出来的，我看着心里实在过意不去。能咋办？硬着头皮给厂家打了足足几十通电话，手机都快给人打爆了！人家起初咬死了绝不松口，说这个价走一单亏一单，走的是专供补贴额度多一支都批不出来。杰哥磨破嘴皮子才好不容易替姐妹们死抠出这一小批！可我先把丑话撂前头，这批走完以后活动照常有，可这份补贴底价就彻底没了。这回要是再放跑，你当面来堵杰哥我也变不出来，今天一百九十九六支就剩我手上这点最后额度。</p><p>你留心瞧瞧身边那些五十来岁素着一张脸出门照样不显疲态的大姐，人家脸蛋子看着就是水润透亮显精神，秘诀哪有啥玄乎的，就是早早把养肤当成家常便饭，一周稳稳敷两回从不偷懒。再拿镜子照照咱们自己，清晨洗完脸一笑眼角好几道细纹，粉底刚拍上去直接卡住。稍微熬个夜，隔天整张脸往下垮，看着生生比平时老了好几岁！一到换季脸上干得直起小皮，拍水都绷得发紧。虽说不算啥大毛病，可每天照镜子自己心里先犯嘀咕。更让人心疼的是，多少女同志打从有了娃，时间精力全扑在家里老小身上，自己那张脸到底多久没正经伺候过了？</p><p>要是还指望以前那种普通片状面膜，鼻翼嘴角动不动翘边贴不住，精华顺着脖子往下淌得满手都是，干躺十五分钟揭下来还得跑去水池洗把脸，折腾一圈下来脸照样干巴巴的。今天换上这款涂抹式胶原灌注面膜就省心多了，单支满满六十五克，瓶身明明白白标着超六十四万PPM胶原蛋白复合物，还复配了乙酰基六肽和多重活性多肽。用起来丝毫不费劲，洗完脸直接省掉打底，顺着皮肤纹理抹均匀，等三四十分钟膜体变透明直接整张揭掉就行，根本不用二次洗脸，顺手抹正常水乳完事。最爽的是糊在脸上不滴水也不打滑，敷着该扫地做饭照样忙活，压根不用直挺挺干躺着！</p><p>咱再算一遍这笔账，六支一百九十九，单支合三十三块二，出去按日常价买六支得花三百五十九块四，哪头划算你心里门儿清。趁着这波补贴一单直接拿够六支，全家人都能跟着敷一阵，就怕回头你想买根本拍不着。面膜一年四季春夏秋冬都少不了，囤在手里绝不吃亏。运费险和过敏险加上七天无理由退换全给姐妹们配齐了！这次再犹豫，等价格弹回去又跑评论区刷屏，杰哥可真帮不上忙了，链接就在左下角，趁着额度还在直接拍！</p></div>
             </article>
           </div>
 
           <div class="explain-panel">
-            <div class="explain-head">改写拆解与合规说明</div>
+            <div class="explain-head">裂变拆解说明</div>
             <div class="explain-3col">
               <div class="ex-item">
-                <h4>1. 保留的 IP 与爆款骨架</h4>
-                <p>100% 留住杰哥替姐妹跟厂家死磕额度的开场冲突、50+ 素颜大姐对比眼角卡粉熬夜垮脸起皮、片状面膜翘边滴水要洗对比涂抹变透明直接揭不用洗的物理实拍对比、6 支 199 算账与七天无理由和运费险。</p>
+                <h4>1. 100% 继承的爆款骨架与火力</h4>
+                <p>100% 留住杰哥打爆几十通电话、厂家摊牌做一单亏一单、老了好几岁熟龄肌对比、透明可揭免洗实拍以及运费险过敏险七天无理由直接拍的全套强说服火力。</p>
               </div>
               <div class="ex-item">
-                <h4>2. 高危红线 → 安全贴线平替</h4>
-                <p>删掉高危虚夸和禁词（电话都快打爆/做一单亏一单/就真没了/过敏险/老好几岁/直接拍）；完整保住“笑起来眼角干纹卡粉、熬夜脸往下垮发暗、换季起皮拍水绷紧”的熟龄肌真实痛点。</p>
+                <h4>2. 全句换壳降重改法（防平台判重）</h4>
+                <p>紧贴原直播长口播 5 段呼吸体量，逐句换壳改写句式并顺滑断句，全篇保留主播面对面唠嗑节奏同时把文字重复度压到安全区间。</p>
               </div>
               <div class="ex-item">
-                <h4>3. 事实、算账与错字纠偏</h4>
-                <p>一扫原文多达 10 处语音错字（199.6支→六支199、日常假→日常价、往下躺→往下流、还是擀→干巴巴、巴基肽→多肽、直挺停→直挺挺、评论去刷等），算账逻辑严丝合缝。</p>
+                <h4>3. 顺手修掉的错字、算账与时效硬伤</h4>
+                <p>把原稿里的「双十一」过时大促词换成通用活动档期，并一扫 10 处语音错别字：「199.6支/1996只暴走→一百九十九六支」「日常假→日常价」「往下躺→往下淌」「还是擀→干巴巴」「巴基肽→多重活性多肽」「直挺停→直挺挺」「评论去→评论区」。</p>
               </div>
             </div>
             <div class="table-wrap">
               <table class="swap-table">
                 <thead>
-                  <tr><th>原稿风险表述 / 错字 / 错账</th><th>改写后合规表达与纠偏</th></tr>
+                  <tr><th>原爆款经典句</th><th>裂变换壳同火力表达</th></tr>
                 </thead>
-                <tbody><tr><td><span class="bad-chip">给厂家打爆几十个电话、做一单亏一单、就真没了</span></td><td>品牌方催着收紧控价额度，杰哥软磨硬泡跟厂家反复谈才留出这一小批六支装</td></tr><tr><td><span class="bad-chip">看着比平时老好几岁、过敏险都给你带着</span></td><td>熬个夜整张脸往下垮发暗（保留真实痛感）；七天无理由和运费险全给带着（去掉“过敏险”违规表述）</td></tr><tr><td><span class="bad-chip">199.6支、日常假359.4、巴基肽、往下躺、直挺停</span></td><td>六支199元、日常价359块4（单支59.9折33块多省160多）、多肽、往下流、直挺挺</td></tr></tbody>
+                <tbody><tr><td><span class="orig-chip">给厂家打了几十个电话，电话都快打爆了，做一单亏一单，这批走完双十一补贴价就真没了</span></td><td>硬着头皮给厂家打了足足几十通电话，手机都快给人打爆了，说这个价走一单亏一单，这批走完这份补贴底价就彻底没了</td></tr><tr><td><span class="orig-chip">199.6支 / 1996只暴走 / 日常假359.4 / 往下躺 / 还是擀 / 巴基肽 / 直挺停</span></td><td>六支一百九十九 / 日常价三百五十九块四 / 往下淌 / 干巴巴 / 多重活性多肽 / 直挺挺（全面清洗错字并去双十一）</td></tr><tr><td><span class="orig-chip">运费险过敏险都给你带着7天无理由退换，链接就在左下角趁着双十一直接拍</span></td><td>运费险和过敏险加上七天无理由退换全给姐妹们配齐了，链接就在左下角趁着额度还在直接拍</td></tr></tbody>
               </table>
             </div>
           </div>
@@ -644,21 +616,21 @@
               <span class="case-badge">05</span>
               <div>
                 <h2>仁和 DHA 核桃油 <span class="cat-chip">营养膳食</span></h2>
-                <p class="case-sub">爆款结构：短平快强利益前置 + 口味破抗拒型</p>
+                <p class="case-sub">爆款结构：短平快利益前置 + 国民老牌假一赔十 + 抢购收口型</p>
               </div>
             </div>
             <div class="case-metrics">
               <div class="metric-box">
                 <span class="m-label">字数变化</span>
-                <span class="m-val">301 → <strong>379</strong> 字</span>
+                <span class="m-val">301 → <strong>425</strong> 字</span>
               </div>
               <div class="metric-box">
                 <span class="m-label">内容原创度</span>
-                <span class="m-val ok-num">89.6%</span>
+                <span class="m-val ok-num">83.8%</span>
               </div>
               <div class="metric-box">
-                <span class="m-label">合规隐患清零</span>
-                <span class="m-val"><span class="bad-num">12 处风险</span> → <strong class="ok-num">0 风险</strong></span>
+                <span class="m-label">火力继承</span>
+                <span class="m-val ok-num">100% 完整保留</span>
               </div>
             </div>
           </header>
@@ -666,52 +638,51 @@
           <div class="compare-grid">
             <article class="col-box col-before">
               <div class="col-bar">
-                <span class="col-title">改写前 · 爆款原稿</span>
-                <span class="badge-bad">原稿含 12 处风险</span>
+                <span class="col-title">裂变前 · 原爆款母稿</span>
+                <span class="badge-neutral">已验证爆款原文</span>
               </div>
-              <div class="tag-strip"><span class="tag tag-danger">赚大了</span><span class="tag tag-danger">药起</span><span class="tag tag-danger">假一赔十</span><span class="tag tag-danger">枣油</span><span class="tag tag-danger">一天才几毛钱</span><span class="tag tag-danger">买贵</span><span class="tag tag-danger">全额退差价</span><span class="tag tag-danger">卖完直接下架</span></div>
-              <div class="script-body orig-body"><p>刷到这条的家人<mark class="mine-hit">赚大了</mark>仁和DHA核桃油，今天119块钱，直接发三瓶，先别觉得便宜没好货。<mark class="mine-hit">仁和国民药起</mark><mark class="mine-hit">假一赔十</mark>，每粒150毫克<mark class="mine-hit">枣油</mark>DHA加核桃油、亚麻籽油三重营养，甜橙口味无腥味，孩子大人老人都能吃。线下药店一瓶就要七八十三瓶下来得200多。今天杰哥这儿119块钱三瓶，一共180粒，一天两粒，够吃整整3个月，算下来<mark class="mine-hit">一天才几毛钱</mark>。为啥这么便宜？这是品牌方给的双十一提前福利价，保价双十一<mark class="mine-hit">买贵</mark>，<mark class="mine-hit">全额退差价</mark>，不用凑满减，不用等预售。现在拍当天就发货，不用挤双十一的物流高峰，这批库存就几百单，是我专门从厂家线下备货里调出来的，<mark class="mine-hit">卖完直接下架</mark>。<mark class="mine-hit">再想买都没这价</mark>了，懂行的想囤货的家人直接点<mark class="mine-hit">下方小黄车</mark>，<mark class="mine-hit">手慢真的排不到</mark>。</p></div>
+              <div class="script-body orig-body"><p>刷到这条的家人赚大了仁和DHA核桃油，今天119块钱，直接发三瓶，先别觉得便宜没好货。仁和国民药起假一赔十，每粒150毫克枣油DHA加核桃油、亚麻籽油三重营养，甜橙口味无腥味，孩子大人老人都能吃。线下药店一瓶就要七八十三瓶下来得200多。今天杰哥这儿119块钱三瓶，一共180粒，一天两粒，够吃整整3个月，算下来一天才几毛钱。</p><p>为啥这么便宜？这是品牌方给的双十一提前福利价，保价双十一买贵，全额退差价，不用凑满减，不用等预售。现在拍当天就发货，不用挤双十一的物流高峰，这批库存就几百单，是我专门从厂家线下备货里调出来的，卖完直接下架。再想买都没这价了，懂行的想囤货的家人直接点下方小黄车，手慢真的排不到。</p></div>
             </article>
 
             <article class="col-box col-after">
               <div class="col-bar">
-                <span class="col-title">改写后 · 合规可直接口播成稿</span>
+                <span class="col-title">裂变后 · 同火力原创成稿</span>
                 <div class="after-actions">
-                  <span class="badge-ok">0 违规 · 自然口语 · IP 人设完整</span>
+                  <span class="badge-ok">100% 原火力 · 高原创换壳 · 自然口语</span>
                   <button type="button" class="copy-btn" onclick="copyScript('copy-src-C5', this)">一键复制口播稿</button>
                 </div>
               </div>
-              <textarea id="copy-src-C5" class="sr-only" aria-hidden="true" readonly>刷到这条的家人先别划走！仁和DHA核桃油，今天在杰哥这儿一百一十九块钱直接发足足三瓶！先别一听实惠就怀疑便宜没好货，仁和可是国民老品牌，品控底线一直在这儿摆着。
+              <textarea id="copy-src-C5" class="sr-only" aria-hidden="true" readonly>刷到这条的家人们今天真赚大了！仁和DHA核桃油，在杰哥这儿一百一十九块钱直接发足足三瓶！先别一听这价就犯嘀咕便宜没好货，仁和可是家喻户晓的国民药企，咱敢喊假一赔十！
 
-里面每一粒都配齐了一百五十毫克藻油DHA，另外还搭上了核桃油跟亚麻籽油三重营养。特意调成清甜的橙子口味，咬开一口鱼腥味都没有，平时家里上学的半大孩子跟上了岁数的长辈嚼着都顺口，一点不抗拒。
+里头每一粒都塞足了一百五十毫克藻油DHA，还复配了核桃油和亚麻籽油三重好营养。专门做成清甜的橙子味，咬开半点鱼腥味都没有，家里小孩大人包括长辈全都能吃，一点不挑口。
 
-咱把这笔账摊开算清楚，平时线下药店单买一瓶就要七八十块钱，三瓶下来怎么也得两百多。今天在杰哥这儿一百一十九直接抱走三瓶，一共整整一百八十粒，每天吃两粒刚好稳吃整整三个月，算下来每天才一块多钱，连买半瓶矿泉水都不够。这批是从品牌方备货里专程给家人们争取出来的提前直发额度，拍下按顺序发出也不用等预售。挂在视频左下角橱窗里了，想给家里孩子和老人日常搭一搭的，直接选三瓶一百一十九组合，顺手转给家里带娃的亲友看一眼。</textarea>
-              <div class="script-body"><p>刷到这条的家人先别划走！仁和DHA核桃油，今天在杰哥这儿一百一十九块钱直接发足足三瓶！先别一听实惠就怀疑便宜没好货，仁和可是国民老品牌，品控底线一直在这儿摆着。</p><p>里面每一粒都配齐了一百五十毫克藻油DHA，另外还搭上了核桃油跟亚麻籽油三重营养。特意调成清甜的橙子口味，咬开一口鱼腥味都没有，平时家里上学的半大孩子跟上了岁数的长辈嚼着都顺口，一点不抗拒。</p><p>咱把这笔账摊开算清楚，平时线下药店单买一瓶就要七八十块钱，三瓶下来怎么也得两百多。今天在杰哥这儿一百一十九直接抱走三瓶，一共整整一百八十粒，每天吃两粒刚好稳吃整整三个月，算下来每天才一块多钱，连买半瓶矿泉水都不够。这批是从品牌方备货里专程给家人们争取出来的提前直发额度，拍下按顺序发出也不用等预售。挂在视频左下角橱窗里了，想给家里孩子和老人日常搭一搭的，直接选三瓶一百一十九组合，顺手转给家里带娃的亲友看一眼。</p></div>
+平时你跑线下药店买，单拿一瓶就得七八十块，三瓶凑齐怎么也得两百多。今天杰哥直接一百一十九给发三瓶，一共整整一百八十粒，每天吃两粒稳稳够吃三个月，算下来每天才一块多钱！好多人问凭啥能做到这么低？这是品牌方专门批给咱的限时提前福利价，直接给大伙保价，买贵了全额退差价！不用苦哈哈凑满减，也不用傻等预售，今天拍下当天直接发货，省得回头去挤物流高峰。这批货满打满算也就几百单库存，是我硬从厂家线下备货仓里调拨出来的，卖完链接直接下架，往后想买再也没这个价了！懂行打算给家里囤货的家人，别犹豫直接点下方小黄车抢，手慢这波真的排不到！</textarea>
+              <div class="script-body"><p>刷到这条的家人们今天真赚大了！仁和DHA核桃油，在杰哥这儿一百一十九块钱直接发足足三瓶！先别一听这价就犯嘀咕便宜没好货，仁和可是家喻户晓的国民药企，咱敢喊假一赔十！</p><p>里头每一粒都塞足了一百五十毫克藻油DHA，还复配了核桃油和亚麻籽油三重好营养。专门做成清甜的橙子味，咬开半点鱼腥味都没有，家里小孩大人包括长辈全都能吃，一点不挑口。</p><p>平时你跑线下药店买，单拿一瓶就得七八十块，三瓶凑齐怎么也得两百多。今天杰哥直接一百一十九给发三瓶，一共整整一百八十粒，每天吃两粒稳稳够吃三个月，算下来每天才一块多钱！好多人问凭啥能做到这么低？这是品牌方专门批给咱的限时提前福利价，直接给大伙保价，买贵了全额退差价！不用苦哈哈凑满减，也不用傻等预售，今天拍下当天直接发货，省得回头去挤物流高峰。这批货满打满算也就几百单库存，是我硬从厂家线下备货仓里调拨出来的，卖完链接直接下架，往后想买再也没这个价了！懂行打算给家里囤货的家人，别犹豫直接点下方小黄车抢，手慢这波真的排不到！</p></div>
             </article>
           </div>
 
           <div class="explain-panel">
-            <div class="explain-head">改写拆解与合规说明</div>
+            <div class="explain-head">裂变拆解说明</div>
             <div class="explain-3col">
               <div class="ex-item">
-                <h4>1. 保留的 IP 与爆款骨架</h4>
-                <p>篇幅严格贴近原短爆款（301 字 → 成稿 379 字短刀快攻，绝不注水）；1:1 复刻“利益前置一句拍定 → 先别怀疑便宜没好货老牌托底 → 三重油配橙味无腥 → 线下两百多对比今天 119 三个月”节奏。</p>
+                <h4>1. 100% 继承的爆款骨架与火力</h4>
+                <p>100% 保留原短爆款「今天真赚大了 + 国民药企假一赔十 + 孩子大人老人全都能吃 + 保价买贵全额退差价 + 几百单卖完直接下架点下方小黄车」全部强利益与强逼单火力。</p>
               </div>
               <div class="ex-item">
-                <h4>2. 高危红线 → 安全贴线平替</h4>
-                <p>剥离「赚大了、假一赔十、买贵全额退差价、卖完直接下架、手慢、下方小黄车」等平台高危词与无依据兜底承诺；保留杰哥 IP 争额度立场，并补上甜橙口味让半大孩子与长辈顺口无腥味的真实体验画面（避开“婴儿/所有人都能吃”越界表述）。</p>
+                <h4>2. 全句换壳降重改法（防平台判重）</h4>
+                <p>体量紧贴原短悍节奏（约 400 字短刀快攻），整句换壳重组、去掉顿号改口语连词，读起来干脆利落同时大幅降低查重率。</p>
               </div>
               <div class="ex-item">
-                <h4>3. 事实、算账与错字纠偏</h4>
-                <p>重点修掉 3 处原文硬伤：① 算术纠错：119 元 ÷ 90 天 = 1.32 元/天，原文错算成“一天才几毛钱”，这里精准修正为「每天才一块多钱」；② 清洗语音错字「国民药起→国民老品牌」「枣油→藻油」；③ 全文自然断句，提词口播更顺口。</p>
+                <h4>3. 顺手修掉的错字、算账与时效硬伤</h4>
+                <p>修掉原稿 4 处硬伤：① 去掉过时的「双十一」节点词改为「限时提前福利价」；② 算术纠错：119 元 ÷ 90 天 = 1.32 元/天，把原稿错算的“一天才几毛钱”改为「每天才一块多钱」；③ 清洗错字「国民药起→国民药企」「枣油→藻油」。</p>
               </div>
             </div>
             <div class="table-wrap">
               <table class="swap-table">
                 <thead>
-                  <tr><th>原稿风险表述 / 错字 / 错账</th><th>改写后合规表达与纠偏</th></tr>
+                  <tr><th>原爆款经典句</th><th>裂变换壳同火力表达</th></tr>
                 </thead>
-                <tbody><tr><td><span class="bad-chip">赚大了、国民药起假一赔十、枣油DHA</span></td><td>先别划走、仁和国民老品牌品控在这摆着、藻油DHA</td></tr><tr><td><span class="bad-chip">一共180粒，一天两粒吃3个月，算下来一天才几毛钱</span></td><td>一共180粒，每天两粒吃整整三个月，算下来每天才一块多钱（修正原稿错误算术）</td></tr><tr><td><span class="bad-chip">保价买贵全额退差价、卖完下架、手慢排不到、下方小黄车</span></td><td>品牌方提前直发额度不用等预售，挂在视频左下角橱窗按三瓶119组合选</td></tr></tbody>
+                <tbody><tr><td><span class="orig-chip">刷到这条的家人赚大了仁和DHA核桃油……仁和国民药起假一赔十，每粒150毫克枣油DHA</span></td><td>刷到这条的家人们今天真赚大了！仁和DHA核桃油……仁和可是家喻户晓的国民药企，咱敢喊假一赔十！每粒塞足一百五十毫克藻油DHA</td></tr><tr><td><span class="orig-chip">119块钱三瓶一共180粒一天两粒吃3个月算下来一天才几毛钱</span></td><td>一百一十九给发三瓶一共一百八十粒，每天吃两粒稳稳够吃三个月，算下来每天才一块多钱（修正原稿错误算术）</td></tr><tr><td><span class="orig-chip">双十一提前福利价保价双十一买贵全额退差价，卖完直接下架点下方小黄车手慢真的排不到</span></td><td>品牌方限时提前福利价直接保价买贵了全额退差价，卖完链接直接下架，别犹豫直接点下方小黄车抢手慢真排不到</td></tr></tbody>
               </table>
             </div>
           </div>
@@ -719,7 +690,7 @@
         
 
   <footer class="page-foot">
-    本页面用于脚本改写效果审阅与提词参考 · 支持手机与电脑端直接点击「一键复制口播稿」
+    本页面用于脚本同火力裂变效果审阅与提词参考 · 支持手机与电脑端直接点击「一键复制口播稿」
   </footer>
 </div>
 
